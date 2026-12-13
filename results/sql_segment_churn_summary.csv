@@ -1,0 +1,20 @@
+segment,segment_type,customers,churned,churn_rate_pct
+35-44,age_group,3440,548,15.9
+45-54,age_group,4342,716,16.5
+55-64,age_group,1499,251,16.7
+65+,age_group,111,11,9.9
+Under 35,age_group,735,101,13.7
+Blue,card_category,9436,1519,16.1
+Gold,card_category,116,21,18.1
+Platinum,card_category,20,5,25.0
+Silver,card_category,555,82,14.8
+$120K +,income_category,727,126,17.3
+$40K - $60K,income_category,1790,271,15.1
+$60K - $80K,income_category,1402,189,13.5
+$80K - $120K,income_category,1535,242,15.8
+Less than $40K,income_category,3561,612,17.2
+Unknown,income_category,1112,187,16.8
+High,spend_tier,1134,246,21.7
+Low,spend_tier,3233,995,30.8
+Medium,spend_tier,5003,376,7.5
+Premium,spend_tier,757,10,1.3

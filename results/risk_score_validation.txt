@@ -1,0 +1,4 @@
+AUC All   (n=10,127): 0.891
+AUC Train (n= 7,078): 0.889
+AUC Test  (n= 3,049): 0.897
+AUC Test, using only 'fewer transactions = riskier': 0.797

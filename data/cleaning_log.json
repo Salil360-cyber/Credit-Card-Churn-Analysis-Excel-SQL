@@ -1,0 +1,107 @@
+{
+  "raw_rows": 10127,
+  "raw_columns": 23,
+  "naive_bayes_columns_dropped": 2,
+  "duplicate_rows": 0,
+  "duplicate_clientnum": 0,
+  "blank_cells": 0,
+  "open_to_buy_mismatch": 0,
+  "utilization_mismatch": 0,
+  "unknown_education": 1519,
+  "unknown_marital": 749,
+  "unknown_income": 1112,
+  "age_min_max": [
+    26,
+    73
+  ],
+  "trans_ct_min_max": [
+    10,
+    139
+  ],
+  "credit_limit_min_max": [
+    1438.3,
+    34516.0
+  ],
+  "customers_with_zero_revolving_balance": 2470,
+  "customers_with_zero_utilization": 2470,
+  "clean_rows": 10127,
+  "clean_columns": 26,
+  "churned": 1627,
+  "churn_rate_pct": 16.07,
+  "split_counts": {
+    "Train": 7078,
+    "Test": 3049
+  },
+  "risk_tiers": {
+    "All": {
+      "High": {
+        "customers": 1885,
+        "churned": 1131,
+        "churn_rate_pct": 60.0,
+        "share_of_churners_pct": 69.5
+      },
+      "Medium": {
+        "customers": 2511,
+        "churned": 337,
+        "churn_rate_pct": 13.4,
+        "share_of_churners_pct": 20.7
+      },
+      "Low": {
+        "customers": 5731,
+        "churned": 159,
+        "churn_rate_pct": 2.8,
+        "share_of_churners_pct": 9.8
+      }
+    },
+    "Train": {
+      "High": {
+        "customers": 1310,
+        "churned": 784,
+        "churn_rate_pct": 59.8,
+        "share_of_churners_pct": 69.3
+      },
+      "Medium": {
+        "customers": 1761,
+        "churned": 229,
+        "churn_rate_pct": 13.0,
+        "share_of_churners_pct": 20.2
+      },
+      "Low": {
+        "customers": 4007,
+        "churned": 118,
+        "churn_rate_pct": 2.9,
+        "share_of_churners_pct": 10.4
+      }
+    },
+    "Test": {
+      "High": {
+        "customers": 575,
+        "churned": 347,
+        "churn_rate_pct": 60.3,
+        "share_of_churners_pct": 70.0
+      },
+      "Medium": {
+        "customers": 750,
+        "churned": 108,
+        "churn_rate_pct": 14.4,
+        "share_of_churners_pct": 21.8
+      },
+      "Low": {
+        "customers": 1724,
+        "churned": 41,
+        "churn_rate_pct": 2.4,
+        "share_of_churners_pct": 8.3
+      }
+    }
+  },
+  "spend_tier_counts": {
+    "Medium": 5003,
+    "Low": 3233,
+    "High": 1134,
+    "Premium": 757
+  },
+  "retention_targets": 754,
+  "retention_targets_annual_spend": 1364720,
+  "active_customers": 8500,
+  "active_annual_spend": 39564575
+}

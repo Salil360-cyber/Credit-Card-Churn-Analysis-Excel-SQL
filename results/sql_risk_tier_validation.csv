@@ -1,0 +1,10 @@
+grp,risk_tier,customers,churned,churn_rate_pct
+All,High,1885,1131,60.0
+All,Low,5731,159,2.8
+All,Medium,2511,337,13.4
+Test,High,575,347,60.3
+Test,Low,1724,41,2.4
+Test,Medium,750,108,14.4
+Train,High,1310,784,59.8
+Train,Low,4007,118,2.9
+Train,Medium,1761,229,13.0

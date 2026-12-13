@@ -1,0 +1,755 @@
+clientnum,card_category,income_category,customer_age,total_trans_amt,total_trans_ct,total_ct_chng_q4_q1,risk_score,risk_reasons
+717658758,Silver,$120K +,49,7962,99,0.435,50,activity at 0.435x of Q1; no revolving balance; 2 product(s)
+717513933,Blue,$120K +,38,7385,90,0.429,50,activity at 0.429x of Q1; no revolving balance; 2 product(s)
+719038008,Blue,Less than $40K,48,4862,41,0.242,59,41 transactions in 12 months; activity at 0.242x of Q1; 3 product(s)
+718163808,Blue,$80K - $120K,37,4809,71,0.479,53,activity at 0.479x of Q1; no revolving balance; 4 contacts with the bank; 3 inactive months
+716939358,Blue,Unknown,43,4632,67,0.457,53,activity at 0.457x of Q1; no revolving balance; 4 contacts with the bank; 3 inactive months
+720686583,Blue,$120K +,46,4487,73,0.431,53,activity at 0.431x of Q1; no revolving balance; 4 contacts with the bank; 3 inactive months
+780055308,Blue,Less than $40K,43,4482,54,0.636,59,54 transactions in 12 months; activity at 0.636x of Q1; no revolving balance; 3 product(s)
+751150233,Blue,Less than $40K,43,4459,65,0.477,54,65 transactions in 12 months; activity at 0.477x of Q1; no revolving balance; 3 product(s)
+721500108,Blue,$60K - $80K,42,4402,55,0.833,50,55 transactions in 12 months; no revolving balance; 3 inactive months
+709275558,Blue,$60K - $80K,54,4238,55,0.719,50,55 transactions in 12 months; no revolving balance; 3 inactive months
+823629333,Blue,$40K - $60K,42,4220,50,1.174,60,50 transactions in 12 months; no revolving balance; 1 product(s); 4 inactive months
+720487308,Blue,$60K - $80K,49,4184,54,1.077,54,54 transactions in 12 months; no revolving balance; 3 product(s); 3 inactive months
+758086458,Blue,Unknown,46,4111,62,0.550,52,62 transactions in 12 months; activity at 0.550x of Q1; no revolving balance; 3 product(s); 4 contacts with the bank; 3 inactive months
+787467858,Silver,$80K - $120K,43,4081,54,0.421,65,54 transactions in 12 months; activity at 0.421x of Q1; 1 product(s)
+710657508,Blue,Less than $40K,32,3975,65,0.477,52,65 transactions in 12 months; activity at 0.477x of Q1; 3 product(s); 4 contacts with the bank; 3 inactive months
+822068583,Blue,Unknown,48,3946,48,1.286,50,48 transactions in 12 months; no revolving balance; 3 inactive months
+715054683,Blue,$80K - $120K,50,3838,60,0.463,67,60 transactions in 12 months; activity at 0.463x of Q1; no revolving balance; 3 product(s); 4 contacts with the bank; 3 inactive months
+712572858,Blue,$80K - $120K,38,3831,45,0.667,50,45 transactions in 12 months; activity at 0.667x of Q1; 2 product(s)
+711795633,Blue,Less than $40K,65,3798,53,0.472,87,53 transactions in 12 months; activity at 0.472x of Q1; no revolving balance; 3 product(s); 4 contacts with the bank; 3 inactive months
+708720558,Blue,$60K - $80K,44,3773,64,0.455,50,64 transactions in 12 months; activity at 0.455x of Q1; no revolving balance
+718358808,Blue,Less than $40K,57,3758,61,0.694,55,61 transactions in 12 months; activity at 0.694x of Q1; no revolving balance; 5 contacts with the bank; 3 inactive months
+718497033,Blue,$120K +,52,3723,53,0.767,50,53 transactions in 12 months; no revolving balance; 3 inactive months
+718025808,Blue,$60K - $80K,61,3689,55,0.618,53,55 transactions in 12 months; activity at 0.618x of Q1; 4 contacts with the bank; 3 inactive months
+714429258,Blue,$60K - $80K,46,3660,55,1.037,50,55 transactions in 12 months; no revolving balance; 3 inactive months
+718285308,Blue,Less than $40K,44,3576,55,0.833,50,55 transactions in 12 months; no revolving balance; 3 inactive months
+716636808,Blue,$120K +,39,3572,55,0.667,55,55 transactions in 12 months; activity at 0.667x of Q1; no revolving balance
+769985883,Blue,$80K - $120K,45,3549,65,0.444,55,65 transactions in 12 months; activity at 0.444x of Q1; no revolving balance; 3 inactive months
+720949083,Blue,Less than $40K,44,3534,53,0.710,50,53 transactions in 12 months; 5 contacts with the bank; 3 inactive months
+714387108,Blue,$80K - $120K,51,3481,51,0.500,55,51 transactions in 12 months; activity at 0.500x of Q1; no revolving balance
+712665633,Silver,Less than $40K,43,3472,51,0.457,63,51 transactions in 12 months; activity at 0.457x of Q1; 4 contacts with the bank
+713497983,Blue,$60K - $80K,49,3459,53,0.710,55,53 transactions in 12 months; no revolving balance; 1 product(s)
+737952333,Blue,Less than $40K,64,3435,65,0.585,54,65 transactions in 12 months; activity at 0.585x of Q1; no revolving balance; 3 product(s); 5 contacts with the bank
+710562258,Blue,$80K - $120K,44,3407,47,1.136,50,47 transactions in 12 months; no revolving balance; 4 inactive months
+802875333,Blue,$60K - $80K,51,3377,54,0.929,62,54 transactions in 12 months; no revolving balance; 3 product(s); 4 contacts with the bank; 3 inactive months
+716639058,Blue,$120K +,51,3278,53,0.828,50,53 transactions in 12 months; no revolving balance; 3 inactive months
+827643858,Blue,Less than $40K,45,3212,64,0.422,50,64 transactions in 12 months; activity at 0.422x of Q1; no revolving balance
+716578158,Blue,Less than $40K,39,3205,49,0.633,55,49 transactions in 12 months; activity at 0.633x of Q1; 5 contacts with the bank
+710809833,Silver,$80K - $120K,40,3193,53,0.559,59,53 transactions in 12 months; activity at 0.559x of Q1; no revolving balance; 3 product(s)
+771335358,Blue,$40K - $60K,37,3161,54,0.688,57,54 transactions in 12 months; activity at 0.688x of Q1; 3 product(s); 4 contacts with the bank; 3 inactive months
+708887433,Blue,Less than $40K,65,3150,59,0.475,50,59 transactions in 12 months; activity at 0.475x of Q1; no revolving balance
+712514508,Blue,$120K +,47,3073,49,1.227,50,49 transactions in 12 months; no revolving balance; 4 inactive months
+715424283,Blue,Less than $40K,31,3059,50,0.613,55,50 transactions in 12 months; activity at 0.613x of Q1; no revolving balance
+719929758,Blue,Unknown,50,3057,54,0.688,60,54 transactions in 12 months; activity at 0.688x of Q1; no revolving balance; 4 inactive months
+708727983,Blue,$60K - $80K,62,3048,54,0.688,55,54 transactions in 12 months; activity at 0.688x of Q1; no revolving balance
+814459833,Blue,Less than $40K,42,3042,55,0.528,68,55 transactions in 12 months; activity at 0.528x of Q1; no revolving balance; 4 contacts with the bank; 3 inactive months
+712851108,Blue,Unknown,51,2965,51,0.594,55,51 transactions in 12 months; activity at 0.594x of Q1; 5 contacts with the bank
+708582858,Blue,$60K - $80K,38,2958,63,0.432,67,63 transactions in 12 months; activity at 0.432x of Q1; no revolving balance; 3 product(s); 4 contacts with the bank; 3 inactive months
+708740808,Blue,$40K - $60K,45,2949,54,1.250,58,54 transactions in 12 months; no revolving balance; 4 contacts with the bank; 3 inactive months
+714902283,Blue,$80K - $120K,43,2843,53,0.828,50,53 transactions in 12 months; no revolving balance; 3 inactive months
+807161508,Blue,Less than $40K,26,2804,52,0.486,60,52 transactions in 12 months; activity at 0.486x of Q1; 3 inactive months
+709633533,Blue,Less than $40K,31,2789,50,1.083,57,50 transactions in 12 months; no revolving balance; 3 product(s); 4 contacts with the bank
+779445108,Blue,$40K - $60K,26,2781,54,0.350,55,54 transactions in 12 months; activity at 0.350x of Q1
+719474583,Blue,$80K - $120K,50,2778,53,0.472,55,53 transactions in 12 months; activity at 0.472x of Q1
+744483633,Blue,$120K +,35,2753,48,1.087,50,48 transactions in 12 months; no revolving balance; 3 inactive months
+719692983,Blue,$60K - $80K,36,2747,42,0.448,72,42 transactions in 12 months; activity at 0.448x of Q1; 3 product(s); 4 contacts with the bank; 3 inactive months
+820288233,Blue,Less than $40K,26,2731,39,0.500,68,39 transactions in 12 months; activity at 0.500x of Q1; no revolving balance; 4 contacts with the bank; 3 inactive months
+717661908,Silver,$80K - $120K,37,2681,55,0.618,55,55 transactions in 12 months; activity at 0.618x of Q1; no revolving balance
+817197333,Blue,Unknown,26,2678,50,0.471,55,50 transactions in 12 months; activity at 0.471x of Q1
+779223858,Blue,$60K - $80K,37,2675,47,1.136,53,47 transactions in 12 months; no revolving balance; 4 contacts with the bank
+717998058,Blue,Less than $40K,26,2644,40,0.481,60,40 transactions in 12 months; activity at 0.481x of Q1; 3 inactive months
+711291558,Blue,$60K - $80K,27,2636,50,0.429,75,50 transactions in 12 months; activity at 0.429x of Q1; no revolving balance; 3 inactive months
+811571733,Blue,Unknown,26,2625,45,0.364,55,45 transactions in 12 months; activity at 0.364x of Q1
+715261458,Blue,Less than $40K,37,2621,49,0.815,53,49 transactions in 12 months; no revolving balance; 4 contacts with the bank
+718563483,Blue,$120K +,30,2611,64,0.455,54,64 transactions in 12 months; activity at 0.455x of Q1; no revolving balance; 3 product(s)
+804867183,Blue,$60K - $80K,37,2599,47,1.136,53,47 transactions in 12 months; no revolving balance; 4 contacts with the bank
+787509408,Blue,Unknown,26,2595,56,0.333,55,56 transactions in 12 months; activity at 0.333x of Q1; no revolving balance; 3 inactive months
+711142308,Blue,$40K - $60K,37,2572,65,0.548,54,65 transactions in 12 months; activity at 0.548x of Q1; no revolving balance; 3 product(s); 5 contacts with the bank
+788761608,Blue,Unknown,26,2564,57,0.462,52,57 transactions in 12 months; activity at 0.462x of Q1; 3 product(s); 4 contacts with the bank; 3 inactive months
+756065433,Blue,$40K - $60K,26,2560,46,0.314,55,46 transactions in 12 months; activity at 0.314x of Q1
+788360283,Blue,$80K - $120K,33,2557,55,0.618,55,55 transactions in 12 months; activity at 0.618x of Q1; no revolving balance
+808292958,Blue,Less than $40K,26,2546,40,0.333,55,40 transactions in 12 months; activity at 0.333x of Q1
+717705858,Blue,$80K - $120K,40,2528,52,0.793,50,52 transactions in 12 months; no revolving balance; 3 inactive months
+716565258,Blue,$80K - $120K,37,2526,54,0.588,63,54 transactions in 12 months; activity at 0.588x of Q1; no revolving balance; 4 contacts with the bank
+716436483,Blue,Less than $40K,45,2521,50,0.667,60,50 transactions in 12 months; activity at 0.667x of Q1; no revolving balance; 4 inactive months
+708119658,Blue,$40K - $60K,49,2519,53,0.472,55,53 transactions in 12 months; activity at 0.472x of Q1
+711173883,Blue,$120K +,36,2516,54,0.385,59,54 transactions in 12 months; activity at 0.385x of Q1; 3 product(s)
+720846558,Blue,$80K - $120K,49,2512,45,0.324,83,45 transactions in 12 months; activity at 0.324x of Q1; no revolving balance; 4 contacts with the bank; 3 inactive months
+721265883,Blue,Less than $40K,26,2510,44,0.294,64,44 transactions in 12 months; activity at 0.294x of Q1; 3 product(s); 3 inactive months
+788810658,Blue,Unknown,37,2503,70,0.489,59,activity at 0.489x of Q1; no revolving balance; 3 product(s); 5 contacts with the bank
+799026633,Blue,$120K +,56,2502,55,0.571,60,55 transactions in 12 months; activity at 0.571x of Q1; 5 contacts with the bank; 3 inactive months
+737982408,Blue,$80K - $120K,33,2501,55,0.528,53,55 transactions in 12 months; activity at 0.528x of Q1; 4 contacts with the bank; 3 inactive months
+807275733,Blue,Unknown,27,2498,37,0.321,55,37 transactions in 12 months; activity at 0.321x of Q1
+716800908,Blue,Unknown,26,2496,49,0.581,55,49 transactions in 12 months; activity at 0.581x of Q1; no revolving balance
+711902058,Blue,$60K - $80K,35,2492,55,0.897,54,55 transactions in 12 months; no revolving balance; 3 product(s); 3 inactive months
+710044308,Blue,$40K - $60K,40,2480,47,0.567,50,47 transactions in 12 months; activity at 0.567x of Q1; 2 product(s)
+711574008,Blue,$80K - $120K,32,2477,59,0.341,70,59 transactions in 12 months; activity at 0.341x of Q1; no revolving balance; 5 contacts with the bank; 3 inactive months
+714892533,Blue,Unknown,26,2473,33,0.833,50,33 transactions in 12 months; no revolving balance; 3 inactive months
+715187733,Blue,Unknown,26,2473,46,0.484,79,46 transactions in 12 months; activity at 0.484x of Q1; no revolving balance; 3 product(s); 4 inactive months
+709693833,Blue,$60K - $80K,47,2468,44,0.419,60,44 transactions in 12 months; activity at 0.419x of Q1; 3 inactive months
+718476033,Blue,Unknown,65,2444,49,0.633,60,49 transactions in 12 months; activity at 0.633x of Q1; 5 contacts with the bank; 3 inactive months
+757266933,Blue,$60K - $80K,52,2431,46,0.484,63,46 transactions in 12 months; activity at 0.484x of Q1; 4 contacts with the bank
+720568083,Blue,$60K - $80K,40,2428,53,0.893,53,53 transactions in 12 months; no revolving balance; 4 contacts with the bank
+718797558,Blue,Unknown,39,2422,46,0.438,59,46 transactions in 12 months; activity at 0.438x of Q1; 3 product(s)
+779236083,Blue,Less than $40K,37,2420,50,0.613,55,50 transactions in 12 months; activity at 0.613x of Q1; no revolving balance
+710633808,Blue,$60K - $80K,26,2411,41,0.281,79,41 transactions in 12 months; activity at 0.281x of Q1; no revolving balance; 3 product(s); 3 inactive months
+716297658,Blue,$80K - $120K,37,2405,55,0.667,63,55 transactions in 12 months; activity at 0.667x of Q1; no revolving balance; 4 contacts with the bank
+718837683,Blue,$120K +,55,2394,50,0.471,68,50 transactions in 12 months; activity at 0.471x of Q1; 4 contacts with the bank; 3 inactive months
+712765158,Blue,Less than $40K,26,2386,47,0.382,60,47 transactions in 12 months; activity at 0.382x of Q1; 3 inactive months
+778502958,Silver,$60K - $80K,47,2385,50,0.515,55,50 transactions in 12 months; activity at 0.515x of Q1; 5 contacts with the bank
+716875083,Blue,$40K - $60K,26,2351,42,0.312,83,42 transactions in 12 months; activity at 0.312x of Q1; no revolving balance; 4 contacts with the bank; 3 inactive months
+713548158,Blue,$40K - $60K,26,2349,41,0.464,55,41 transactions in 12 months; activity at 0.464x of Q1
+714697533,Blue,$60K - $80K,26,2344,48,0.297,75,48 transactions in 12 months; activity at 0.297x of Q1; no revolving balance; 3 inactive months
+785080308,Blue,Less than $40K,37,2344,48,0.920,50,48 transactions in 12 months; no revolving balance; 3 inactive months
+716692683,Blue,$40K - $60K,31,2318,54,0.688,55,54 transactions in 12 months; activity at 0.688x of Q1; no revolving balance
+816325533,Blue,Less than $40K,39,2315,49,0.581,60,49 transactions in 12 months; activity at 0.581x of Q1; 5 contacts with the bank; 3 inactive months
+772571508,Blue,Less than $40K,34,2311,43,0.654,55,43 transactions in 12 months; activity at 0.654x of Q1; no revolving balance
+710632683,Blue,$40K - $60K,31,2308,49,0.400,70,49 transactions in 12 months; activity at 0.400x of Q1; no revolving balance
+809818008,Blue,$80K - $120K,36,2300,60,0.463,59,60 transactions in 12 months; activity at 0.463x of Q1; 3 product(s); 5 contacts with the bank; 3 inactive months
+820075983,Blue,Less than $40K,26,2299,49,0.485,60,49 transactions in 12 months; activity at 0.485x of Q1; 3 inactive months
+717277833,Blue,Unknown,27,2294,45,0.452,63,45 transactions in 12 months; activity at 0.452x of Q1; 4 contacts with the bank
+712933083,Blue,$80K - $120K,37,2292,49,0.441,55,49 transactions in 12 months; activity at 0.441x of Q1
+714566958,Blue,$80K - $120K,44,2291,40,0.600,55,40 transactions in 12 months; activity at 0.600x of Q1; 5 contacts with the bank
+708735183,Blue,Less than $40K,35,2289,49,0.441,60,49 transactions in 12 months; activity at 0.441x of Q1; 3 inactive months
+751227183,Blue,$80K - $120K,36,2283,51,0.889,54,51 transactions in 12 months; 3 product(s); 5 contacts with the bank; 3 inactive months
+710872233,Blue,$40K - $60K,27,2280,49,0.400,70,49 transactions in 12 months; activity at 0.400x of Q1; no revolving balance
+714926508,Silver,$80K - $120K,52,2275,46,0.438,60,46 transactions in 12 months; activity at 0.438x of Q1; 4 inactive months
+711219333,Blue,$120K +,33,2273,49,0.485,55,49 transactions in 12 months; activity at 0.485x of Q1
+714248733,Blue,Unknown,26,2272,46,0.438,55,46 transactions in 12 months; activity at 0.438x of Q1
+713413758,Blue,Unknown,26,2270,44,0.333,60,44 transactions in 12 months; activity at 0.333x of Q1; 3 inactive months
+790225758,Blue,$80K - $120K,41,2262,47,0.424,60,47 transactions in 12 months; activity at 0.424x of Q1; 3 inactive months
+771556308,Blue,Less than $40K,26,2255,48,0.500,53,48 transactions in 12 months; activity at 0.500x of Q1; 4 contacts with the bank; 3 inactive months
+708243483,Blue,$120K +,53,2248,51,0.645,55,51 transactions in 12 months; activity at 0.645x of Q1; 5 contacts with the bank
+719819958,Blue,$40K - $60K,34,2243,43,0.483,63,43 transactions in 12 months; activity at 0.483x of Q1; 4 contacts with the bank
+779465358,Blue,Unknown,26,2243,38,0.462,60,38 transactions in 12 months; activity at 0.462x of Q1; 3 inactive months
+788723133,Blue,$40K - $60K,36,2240,53,0.395,55,53 transactions in 12 months; activity at 0.395x of Q1
+714779733,Blue,$60K - $80K,44,2237,33,0.435,67,33 transactions in 12 months; activity at 0.435x of Q1; 3 product(s); 4 contacts with the bank
+710375283,Blue,$40K - $60K,26,2236,55,0.410,60,55 transactions in 12 months; activity at 0.410x of Q1; 3 inactive months
+712452033,Blue,Less than $40K,26,2225,44,0.294,55,44 transactions in 12 months; activity at 0.294x of Q1
+818929158,Blue,$40K - $60K,36,2220,53,0.828,54,53 transactions in 12 months; no revolving balance; 3 product(s); 3 inactive months
+812788233,Blue,Less than $40K,31,2205,43,0.265,63,43 transactions in 12 months; activity at 0.265x of Q1; 4 contacts with the bank
+719706483,Blue,$120K +,33,2202,46,0.394,60,46 transactions in 12 months; activity at 0.394x of Q1; 3 inactive months
+721344858,Blue,Less than $40K,26,2192,36,0.440,68,36 transactions in 12 months; activity at 0.440x of Q1; 4 contacts with the bank; 4 inactive months
+788965683,Blue,Less than $40K,49,2170,41,0.464,75,41 transactions in 12 months; activity at 0.464x of Q1; no revolving balance; 3 inactive months
+713277783,Silver,$40K - $60K,45,2168,55,0.486,55,55 transactions in 12 months; activity at 0.486x of Q1
+813469458,Blue,$40K - $60K,26,2167,48,0.412,60,48 transactions in 12 months; activity at 0.412x of Q1; 3 inactive months
+711929058,Blue,Unknown,28,2157,49,1.882,50,49 transactions in 12 months; 5 contacts with the bank; 3 inactive months
+712586583,Blue,$40K - $60K,26,2152,50,0.471,68,50 transactions in 12 months; activity at 0.471x of Q1; 4 contacts with the bank; 3 inactive months
+710528583,Blue,$40K - $60K,26,2148,40,0.379,63,40 transactions in 12 months; activity at 0.379x of Q1; 4 contacts with the bank
+710391258,Blue,$40K - $60K,27,2147,41,0.519,52,41 transactions in 12 months; activity at 0.519x of Q1; 3 product(s); 4 contacts with the bank
+709986633,Blue,$40K - $60K,29,2144,41,0.577,59,41 transactions in 12 months; activity at 0.577x of Q1; no revolving balance; 3 product(s)
+713049933,Blue,Unknown,65,2144,44,0.630,55,44 transactions in 12 months; activity at 0.630x of Q1; no revolving balance
+721023708,Blue,$60K - $80K,47,2142,62,0.378,59,62 transactions in 12 months; activity at 0.378x of Q1; no revolving balance; 3 product(s); 3 inactive months
+709997958,Blue,$40K - $60K,39,2133,54,0.543,68,54 transactions in 12 months; activity at 0.543x of Q1; no revolving balance; 4 contacts with the bank; 3 inactive months
+770871708,Blue,$40K - $60K,62,2123,56,0.697,50,56 transactions in 12 months; activity at 0.697x of Q1; no revolving balance; 5 contacts with the bank
+718627458,Blue,Unknown,43,2119,52,1.000,54,52 transactions in 12 months; no revolving balance; 3 product(s); 4 inactive months
+778574283,Blue,$40K - $60K,53,2118,64,0.455,50,64 transactions in 12 months; activity at 0.455x of Q1; no revolving balance
+803776533,Blue,$60K - $80K,46,2118,52,0.576,64,52 transactions in 12 months; activity at 0.576x of Q1; no revolving balance; 3 product(s); 3 inactive months
+715401633,Blue,Less than $40K,43,2111,38,0.462,59,38 transactions in 12 months; activity at 0.462x of Q1; 3 product(s)
+770241333,Blue,Less than $40K,49,2104,44,0.467,67,44 transactions in 12 months; activity at 0.467x of Q1; 3 product(s); 4 contacts with the bank
+789893808,Silver,$120K +,52,2100,38,0.407,55,38 transactions in 12 months; activity at 0.407x of Q1
+711065133,Blue,$40K - $60K,26,2099,39,0.857,53,39 transactions in 12 months; no revolving balance; 4 contacts with the bank
+816033783,Blue,$60K - $80K,26,2099,34,0.417,55,34 transactions in 12 months; activity at 0.417x of Q1
+721217283,Blue,$120K +,27,2094,36,0.333,55,36 transactions in 12 months; activity at 0.333x of Q1
+756629133,Blue,Less than $40K,61,2088,37,0.682,59,37 transactions in 12 months; activity at 0.682x of Q1; no revolving balance; 3 product(s)
+779686683,Blue,Less than $40K,26,2088,34,0.478,60,34 transactions in 12 months; activity at 0.478x of Q1; 3 inactive months
+713734758,Blue,Unknown,35,2080,50,0.351,55,50 transactions in 12 months; activity at 0.351x of Q1
+711885258,Blue,Less than $40K,47,2078,42,0.680,53,42 transactions in 12 months; activity at 0.680x of Q1; 4 contacts with the bank; 3 inactive months
+720113433,Blue,$60K - $80K,61,2073,43,0.654,52,43 transactions in 12 months; activity at 0.654x of Q1; 3 product(s); 4 contacts with the bank
+787570758,Blue,$120K +,35,2070,44,0.467,72,44 transactions in 12 months; activity at 0.467x of Q1; 3 product(s); 4 contacts with the bank; 3 inactive months
+710572458,Blue,Unknown,36,2069,43,0.536,55,43 transactions in 12 months; activity at 0.536x of Q1; no revolving balance
+778386033,Blue,$60K - $80K,38,2068,34,0.619,53,34 transactions in 12 months; activity at 0.619x of Q1; 4 contacts with the bank; 3 inactive months
+715074258,Blue,$40K - $60K,26,2067,42,0.355,75,42 transactions in 12 months; activity at 0.355x of Q1; no revolving balance; 3 inactive months
+717678408,Blue,$40K - $60K,61,2066,51,0.457,63,51 transactions in 12 months; activity at 0.457x of Q1; 4 contacts with the bank
+717487983,Blue,$80K - $120K,39,2062,55,0.486,60,55 transactions in 12 months; activity at 0.486x of Q1; 3 inactive months
+720158208,Blue,$60K - $80K,37,2058,49,0.485,60,49 transactions in 12 months; activity at 0.485x of Q1; 3 inactive months
+716400633,Blue,$40K - $60K,33,2057,54,0.421,60,54 transactions in 12 months; activity at 0.421x of Q1; 3 inactive months
+827631483,Blue,$80K - $120K,57,2053,55,0.528,52,55 transactions in 12 months; activity at 0.528x of Q1; 3 product(s); 4 contacts with the bank
+709429533,Blue,Unknown,49,2047,41,0.864,58,41 transactions in 12 months; no revolving balance; 4 contacts with the bank; 3 inactive months
+710490708,Blue,$80K - $120K,54,2047,46,0.533,55,46 transactions in 12 months; activity at 0.533x of Q1; no revolving balance
+720942333,Blue,$40K - $60K,49,2043,52,1.000,58,52 transactions in 12 months; no revolving balance; 4 contacts with the bank; 3 inactive months
+795237183,Blue,$40K - $60K,51,2041,32,0.684,67,32 transactions in 12 months; activity at 0.684x of Q1; no revolving balance; 3 product(s); 4 contacts with the bank
+710241858,Blue,Less than $40K,39,2040,36,0.440,78,36 transactions in 12 months; activity at 0.440x of Q1; no revolving balance; 4 contacts with the bank
+818908833,Blue,$40K - $60K,46,2038,45,0.364,70,45 transactions in 12 months; activity at 0.364x of Q1; no revolving balance
+709918158,Blue,$80K - $120K,43,2028,51,0.545,60,51 transactions in 12 months; activity at 0.545x of Q1; no revolving balance; 6 inactive months
+720854358,Blue,$40K - $60K,27,2026,49,0.441,63,49 transactions in 12 months; activity at 0.441x of Q1; 4 contacts with the bank
+709334658,Blue,Less than $40K,39,2025,51,0.378,70,51 transactions in 12 months; activity at 0.378x of Q1; 5 contacts with the bank
+708446808,Blue,$80K - $120K,33,2017,48,0.455,60,48 transactions in 12 months; activity at 0.455x of Q1; 3 inactive months
+827055333,Blue,$40K - $60K,43,2015,37,0.682,60,37 transactions in 12 months; activity at 0.682x of Q1; 5 contacts with the bank; 3 inactive months
+785328408,Blue,Less than $40K,37,2013,41,0.367,55,41 transactions in 12 months; activity at 0.367x of Q1
+827691858,Blue,Less than $40K,46,2006,52,0.405,67,52 transactions in 12 months; activity at 0.405x of Q1; 3 product(s); 4 contacts with the bank
+717776808,Blue,Less than $40K,47,2005,54,0.459,59,54 transactions in 12 months; activity at 0.459x of Q1; 3 product(s)
+809342208,Blue,Unknown,26,2005,47,0.469,70,47 transactions in 12 months; activity at 0.469x of Q1; no revolving balance
+715055433,Blue,$60K - $80K,36,2004,44,0.419,68,44 transactions in 12 months; activity at 0.419x of Q1; 4 contacts with the bank; 3 inactive months
+719647383,Blue,$80K - $120K,35,2001,49,0.485,55,49 transactions in 12 months; activity at 0.485x of Q1
+716355783,Blue,$60K - $80K,36,1999,44,0.571,55,44 transactions in 12 months; activity at 0.571x of Q1; no revolving balance
+784798683,Blue,$40K - $60K,38,1999,39,0.560,59,39 transactions in 12 months; activity at 0.560x of Q1; no revolving balance; 3 product(s)
+716549058,Blue,$40K - $60K,45,1998,41,0.464,59,41 transactions in 12 months; activity at 0.464x of Q1; 3 product(s)
+719494983,Blue,Less than $40K,26,1997,44,0.419,60,44 transactions in 12 months; activity at 0.419x of Q1; 3 inactive months
+714179658,Blue,$120K +,43,1996,48,0.548,59,48 transactions in 12 months; activity at 0.548x of Q1; no revolving balance; 3 product(s)
+719873808,Blue,$60K - $80K,34,1995,53,0.262,59,53 transactions in 12 months; activity at 0.262x of Q1; 3 product(s)
+718244958,Blue,Unknown,36,1989,37,0.480,55,37 transactions in 12 months; activity at 0.480x of Q1
+716207508,Blue,$60K - $80K,36,1981,38,0.357,63,38 transactions in 12 months; activity at 0.357x of Q1; 4 contacts with the bank
+780998133,Blue,$80K - $120K,43,1980,45,0.607,57,45 transactions in 12 months; activity at 0.607x of Q1; 3 product(s); 4 contacts with the bank; 4 inactive months
+778855383,Blue,Less than $40K,36,1975,40,0.600,59,40 transactions in 12 months; activity at 0.600x of Q1; no revolving balance; 3 product(s)
+715956258,Blue,Less than $40K,35,1974,60,0.364,62,60 transactions in 12 months; activity at 0.364x of Q1; no revolving balance; 3 product(s); 4 contacts with the bank
+775198608,Blue,Less than $40K,38,1970,40,0.818,50,40 transactions in 12 months; no revolving balance; 3 inactive months
+787488108,Blue,Unknown,48,1970,51,0.645,53,51 transactions in 12 months; activity at 0.645x of Q1; 4 contacts with the bank; 4 inactive months
+710255208,Blue,Less than $40K,60,1969,41,0.367,63,41 transactions in 12 months; activity at 0.367x of Q1; 4 contacts with the bank
+716211258,Blue,Less than $40K,59,1966,43,1.150,58,43 transactions in 12 months; no revolving balance; 4 contacts with the bank; 5 inactive months
+772399983,Silver,$80K - $120K,55,1966,31,0.550,52,31 transactions in 12 months; activity at 0.550x of Q1; 3 product(s); 4 contacts with the bank
+709405758,Blue,$60K - $80K,36,1965,49,0.256,60,49 transactions in 12 months; activity at 0.256x of Q1; 3 inactive months
+712283808,Silver,Less than $40K,50,1964,44,0.467,55,44 transactions in 12 months; activity at 0.467x of Q1
+713030958,Blue,Less than $40K,57,1964,54,0.800,50,54 transactions in 12 months; no revolving balance; 3 inactive months
+804840033,Blue,$60K - $80K,45,1960,48,0.600,68,48 transactions in 12 months; activity at 0.600x of Q1; no revolving balance; 4 contacts with the bank; 6 inactive months
+719227233,Blue,Less than $40K,27,1954,43,0.344,64,43 transactions in 12 months; activity at 0.344x of Q1; 3 product(s); 3 inactive months
+717268458,Blue,$60K - $80K,61,1952,50,0.667,53,50 transactions in 12 months; activity at 0.667x of Q1; 4 contacts with the bank; 3 inactive months
+719233833,Blue,Less than $40K,35,1944,55,0.618,57,55 transactions in 12 months; activity at 0.618x of Q1; 3 product(s); 4 contacts with the bank; 3 inactive months
+714547458,Blue,$40K - $60K,65,1941,51,0.417,79,51 transactions in 12 months; activity at 0.417x of Q1; no revolving balance; 3 product(s); 3 inactive months
+771886233,Silver,$60K - $80K,48,1941,51,1.318,50,51 transactions in 12 months; 5 contacts with the bank; 3 inactive months
+794627208,Blue,$60K - $80K,43,1935,52,0.368,60,52 transactions in 12 months; activity at 0.368x of Q1; 3 inactive months
+817925058,Blue,Unknown,50,1932,35,0.346,63,35 transactions in 12 months; activity at 0.346x of Q1; 4 contacts with the bank
+720747633,Blue,$40K - $60K,32,1931,48,0.371,67,48 transactions in 12 months; activity at 0.371x of Q1; 3 product(s); 4 contacts with the bank
+718435158,Blue,$120K +,50,1930,36,0.440,78,36 transactions in 12 months; activity at 0.440x of Q1; no revolving balance; 4 contacts with the bank
+779519058,Platinum,Unknown,51,1929,40,0.481,59,40 transactions in 12 months; activity at 0.481x of Q1; 3 product(s)
+720440583,Blue,$80K - $120K,35,1927,47,0.382,55,47 transactions in 12 months; activity at 0.382x of Q1
+711329658,Blue,$120K +,30,1925,42,0.448,67,42 transactions in 12 months; activity at 0.448x of Q1; 3 product(s); 4 contacts with the bank
+721218408,Blue,$120K +,53,1924,54,0.317,68,54 transactions in 12 months; activity at 0.317x of Q1; 4 contacts with the bank; 3 inactive months
+771183933,Blue,$80K - $120K,39,1923,49,0.400,55,49 transactions in 12 months; activity at 0.400x of Q1
+718310733,Blue,$80K - $120K,50,1922,48,0.600,60,48 transactions in 12 months; activity at 0.600x of Q1; no revolving balance; 3 inactive months
+709897983,Blue,$40K - $60K,35,1921,26,0.444,55,26 transactions in 12 months; activity at 0.444x of Q1
+709735008,Blue,$80K - $120K,35,1920,34,0.619,52,34 transactions in 12 months; activity at 0.619x of Q1; 3 product(s); 4 contacts with the bank
+789326808,Blue,$60K - $80K,26,1917,37,0.480,55,37 transactions in 12 months; activity at 0.480x of Q1
+770781558,Blue,Less than $40K,35,1914,31,0.348,55,31 transactions in 12 months; activity at 0.348x of Q1
+720659283,Blue,$60K - $80K,37,1910,43,0.593,53,43 transactions in 12 months; activity at 0.593x of Q1; 4 contacts with the bank; 3 inactive months
+770146008,Blue,$40K - $60K,59,1908,37,0.370,60,37 transactions in 12 months; activity at 0.370x of Q1; 3 inactive months
+711757383,Blue,Less than $40K,50,1905,39,0.345,70,39 transactions in 12 months; activity at 0.345x of Q1; no revolving balance
+719363283,Blue,Less than $40K,59,1904,47,0.382,74,47 transactions in 12 months; activity at 0.382x of Q1; no revolving balance; 3 product(s)
+804663258,Blue,$80K - $120K,54,1903,49,0.633,52,49 transactions in 12 months; activity at 0.633x of Q1; 3 product(s); 4 contacts with the bank
+720666333,Blue,$120K +,36,1897,39,0.393,75,39 transactions in 12 months; activity at 0.393x of Q1; no revolving balance; 3 inactive months
+713828208,Blue,$60K - $80K,47,1895,57,0.425,50,57 transactions in 12 months; activity at 0.425x of Q1; no revolving balance
+815838633,Blue,$60K - $80K,34,1889,51,0.457,59,51 transactions in 12 months; activity at 0.457x of Q1; 3 product(s)
+711480108,Blue,$60K - $80K,37,1888,43,0.433,67,43 transactions in 12 months; activity at 0.433x of Q1; 3 product(s); 4 contacts with the bank
+719243808,Blue,Less than $40K,33,1888,39,0.625,52,39 transactions in 12 months; activity at 0.625x of Q1; 3 product(s); 4 contacts with the bank
+789415983,Blue,$60K - $80K,36,1888,42,0.448,60,42 transactions in 12 months; activity at 0.448x of Q1; 3 inactive months
+717631008,Blue,$80K - $120K,38,1886,48,0.500,55,48 transactions in 12 months; activity at 0.500x of Q1; no revolving balance
+778465533,Blue,Less than $40K,54,1885,51,0.545,59,51 transactions in 12 months; activity at 0.545x of Q1; no revolving balance; 3 product(s)
+779611008,Blue,$40K - $60K,29,1885,55,0.528,68,55 transactions in 12 months; activity at 0.528x of Q1; no revolving balance; 4 contacts with the bank; 3 inactive months
+709879458,Blue,Unknown,54,1881,45,0.607,50,45 transactions in 12 months; activity at 0.607x of Q1; 2 product(s)
+767753958,Blue,$40K - $60K,37,1881,51,0.417,55,51 transactions in 12 months; activity at 0.417x of Q1
+710616183,Blue,Unknown,46,1879,34,0.700,58,34 transactions in 12 months; no revolving balance; 4 contacts with the bank; 3 inactive months
+793581933,Silver,$40K - $60K,50,1878,55,0.410,68,55 transactions in 12 months; activity at 0.410x of Q1; 4 contacts with the bank; 3 inactive months
+712494108,Silver,$60K - $80K,38,1872,52,0.486,72,52 transactions in 12 months; activity at 0.486x of Q1; 3 product(s); 4 contacts with the bank; 3 inactive months
+715241583,Blue,$120K +,34,1870,45,0.667,52,45 transactions in 12 months; activity at 0.667x of Q1; 3 product(s); 4 contacts with the bank
+719952408,Blue,Less than $40K,30,1870,51,0.275,64,51 transactions in 12 months; activity at 0.275x of Q1; 3 product(s); 3 inactive months
+713237958,Blue,$40K - $60K,34,1868,43,0.344,63,43 transactions in 12 months; activity at 0.344x of Q1; 4 contacts with the bank
+711836733,Blue,$120K +,43,1867,45,0.875,54,45 transactions in 12 months; no revolving balance; 3 product(s); 3 inactive months
+709096908,Blue,$120K +,57,1865,35,0.458,60,35 transactions in 12 months; activity at 0.458x of Q1; 3 inactive months
+721342383,Blue,$80K - $120K,39,1860,37,0.850,50,37 transactions in 12 months; no revolving balance; 3 inactive months
+778137108,Blue,$80K - $120K,43,1860,47,0.306,55,47 transactions in 12 months; activity at 0.306x of Q1
+716811483,Blue,Less than $40K,30,1859,43,0.536,55,43 transactions in 12 months; activity at 0.536x of Q1; no revolving balance
+719273733,Blue,$60K - $80K,37,1855,29,0.318,75,29 transactions in 12 months; activity at 0.318x of Q1; 5 contacts with the bank; 3 inactive months
+715394883,Blue,Unknown,35,1852,47,0.424,67,47 transactions in 12 months; activity at 0.424x of Q1; 3 product(s); 4 contacts with the bank
+714772758,Blue,Less than $40K,35,1851,48,0.455,63,48 transactions in 12 months; activity at 0.455x of Q1; 4 contacts with the bank
+721205508,Blue,$80K - $120K,47,1848,56,0.514,52,56 transactions in 12 months; activity at 0.514x of Q1; no revolving balance; 3 product(s); 4 contacts with the bank; 3 inactive months
+710844408,Blue,$60K - $80K,38,1843,28,0.647,60,28 transactions in 12 months; activity at 0.647x of Q1; no revolving balance; 3 inactive months
+788210583,Blue,$40K - $60K,62,1843,49,0.581,72,49 transactions in 12 months; activity at 0.581x of Q1; no revolving balance; 3 product(s); 4 contacts with the bank; 3 inactive months
+771196083,Blue,$80K - $120K,47,1837,37,0.682,60,37 transactions in 12 months; activity at 0.682x of Q1; no revolving balance; 3 inactive months
+783020958,Blue,$80K - $120K,39,1836,46,0.586,53,46 transactions in 12 months; activity at 0.586x of Q1; 4 contacts with the bank; 6 inactive months
+712187808,Blue,$40K - $60K,27,1826,35,0.750,58,35 transactions in 12 months; no revolving balance; 4 contacts with the bank; 3 inactive months
+779696883,Blue,$60K - $80K,48,1825,31,0.348,63,31 transactions in 12 months; activity at 0.348x of Q1; 4 contacts with the bank
+778456983,Blue,Less than $40K,38,1823,49,0.361,60,49 transactions in 12 months; activity at 0.361x of Q1; 3 inactive months
+715968858,Blue,Unknown,28,1822,33,0.320,55,33 transactions in 12 months; activity at 0.320x of Q1
+794113758,Blue,$60K - $80K,60,1821,55,0.447,55,55 transactions in 12 months; activity at 0.447x of Q1
+720848733,Blue,$80K - $120K,38,1815,33,0.435,60,33 transactions in 12 months; activity at 0.435x of Q1; 3 inactive months
+720868683,Blue,$40K - $60K,50,1814,37,0.370,55,37 transactions in 12 months; activity at 0.370x of Q1
+717138558,Blue,$40K - $60K,28,1813,31,0.409,70,31 transactions in 12 months; activity at 0.409x of Q1; no revolving balance
+772000533,Blue,$60K - $80K,59,1809,23,0.278,60,23 transactions in 12 months; activity at 0.278x of Q1; 3 inactive months
+788971308,Blue,Less than $40K,62,1809,41,0.464,60,41 transactions in 12 months; activity at 0.464x of Q1; 4 inactive months
+804403908,Blue,$60K - $80K,50,1806,31,0.409,55,31 transactions in 12 months; activity at 0.409x of Q1
+709584483,Blue,Less than $40K,33,1805,44,0.467,63,44 transactions in 12 months; activity at 0.467x of Q1; 4 contacts with the bank
+708913233,Blue,$40K - $60K,37,1802,34,0.478,64,34 transactions in 12 months; activity at 0.478x of Q1; 3 product(s); 4 inactive months
+758765808,Blue,Less than $40K,36,1802,40,0.481,68,40 transactions in 12 months; activity at 0.481x of Q1; 4 contacts with the bank; 3 inactive months
+713039808,Blue,Less than $40K,45,1801,48,0.600,59,48 transactions in 12 months; activity at 0.600x of Q1; no revolving balance; 3 product(s)
+720497958,Blue,$80K - $120K,29,1800,41,0.519,60,41 transactions in 12 months; activity at 0.519x of Q1; no revolving balance; 3 inactive months
+712589658,Silver,Less than $40K,45,1795,37,0.480,55,37 transactions in 12 months; activity at 0.480x of Q1
+719831958,Blue,$120K +,49,1793,44,0.833,53,44 transactions in 12 months; no revolving balance; 4 contacts with the bank
+712340733,Blue,Unknown,42,1792,48,0.455,55,48 transactions in 12 months; activity at 0.455x of Q1
+714178458,Blue,$80K - $120K,45,1792,53,0.395,64,53 transactions in 12 months; activity at 0.395x of Q1; 3 product(s); 3 inactive months
+709422183,Blue,Less than $40K,58,1788,45,0.364,55,45 transactions in 12 months; activity at 0.364x of Q1
+714073983,Blue,$40K - $60K,47,1788,46,0.586,60,46 transactions in 12 months; activity at 0.586x of Q1; no revolving balance; 3 inactive months
+714495258,Blue,Less than $40K,26,1786,37,0.370,55,37 transactions in 12 months; activity at 0.370x of Q1
+719737833,Blue,Less than $40K,46,1783,40,0.667,55,40 transactions in 12 months; activity at 0.667x of Q1; no revolving balance
+708486033,Blue,Unknown,55,1782,48,0.333,59,48 transactions in 12 months; activity at 0.333x of Q1; 3 product(s)
+820020258,Blue,$40K - $60K,55,1778,40,0.290,68,40 transactions in 12 months; activity at 0.290x of Q1; 4 contacts with the bank; 3 inactive months
+771602883,Blue,$80K - $120K,42,1776,44,0.571,53,44 transactions in 12 months; activity at 0.571x of Q1; 4 contacts with the bank; 5 inactive months
+801728658,Blue,$60K - $80K,53,1773,38,0.407,60,38 transactions in 12 months; activity at 0.407x of Q1; 3 inactive months
+718870158,Blue,$60K - $80K,47,1772,52,0.486,55,52 transactions in 12 months; activity at 0.486x of Q1
+797643708,Blue,$120K +,47,1772,53,0.559,52,53 transactions in 12 months; activity at 0.559x of Q1; 3 product(s); 4 contacts with the bank
+708741633,Blue,$60K - $80K,52,1771,41,0.367,83,41 transactions in 12 months; activity at 0.367x of Q1; no revolving balance; 4 contacts with the bank; 3 inactive months
+720673008,Blue,Less than $40K,49,1771,47,0.516,57,47 transactions in 12 months; activity at 0.516x of Q1; 3 product(s); 4 contacts with the bank; 3 inactive months
+720626058,Blue,$80K - $120K,37,1768,52,0.576,53,52 transactions in 12 months; activity at 0.576x of Q1; 4 contacts with the bank; 4 inactive months
+751487358,Blue,Less than $40K,39,1765,40,0.600,60,40 transactions in 12 months; activity at 0.600x of Q1; no revolving balance; 6 inactive months
+714989583,Blue,$60K - $80K,46,1763,44,0.189,59,44 transactions in 12 months; activity at 0.189x of Q1; 3 product(s)
+715457658,Blue,Unknown,29,1757,48,0.548,57,48 transactions in 12 months; activity at 0.548x of Q1; 3 product(s); 4 contacts with the bank; 3 inactive months
+711835758,Blue,$120K +,50,1756,35,0.250,60,35 transactions in 12 months; activity at 0.250x of Q1; 5 inactive months
+778357458,Blue,Less than $40K,44,1756,42,0.355,60,42 transactions in 12 months; activity at 0.355x of Q1; 3 inactive months
+713490483,Blue,$80K - $120K,61,1755,54,0.543,55,54 transactions in 12 months; activity at 0.543x of Q1; no revolving balance
+787504158,Blue,Less than $40K,36,1755,42,0.448,60,42 transactions in 12 months; activity at 0.448x of Q1; 3 inactive months
+779480658,Blue,Unknown,58,1754,44,0.692,57,44 transactions in 12 months; activity at 0.692x of Q1; 3 product(s); 4 contacts with the bank; 3 inactive months
+720135333,Blue,Less than $40K,45,1753,49,0.441,55,49 transactions in 12 months; activity at 0.441x of Q1
+770769483,Blue,$40K - $60K,35,1749,33,0.435,59,33 transactions in 12 months; activity at 0.435x of Q1; 3 product(s)
+816596583,Blue,$80K - $120K,45,1749,50,0.429,60,50 transactions in 12 months; activity at 0.429x of Q1; 3 inactive months
+716219808,Blue,$60K - $80K,49,1742,41,0.323,70,41 transactions in 12 months; activity at 0.323x of Q1; no revolving balance
+818248383,Blue,$60K - $80K,33,1742,35,1.500,54,35 transactions in 12 months; no revolving balance; 3 product(s); 3 inactive months
+721038408,Blue,Less than $40K,38,1741,43,0.654,55,43 transactions in 12 months; activity at 0.654x of Q1; no revolving balance
+814833408,Blue,$60K - $80K,56,1741,45,0.364,72,45 transactions in 12 months; activity at 0.364x of Q1; 3 product(s); 4 contacts with the bank; 3 inactive months
+716253858,Blue,$80K - $120K,37,1740,43,0.536,50,43 transactions in 12 months; activity at 0.536x of Q1; 2 product(s)
+820981383,Blue,Less than $40K,44,1739,42,0.448,63,42 transactions in 12 months; activity at 0.448x of Q1; 4 contacts with the bank
+717669483,Blue,$80K - $120K,52,1737,38,0.900,54,38 transactions in 12 months; no revolving balance; 3 product(s); 3 inactive months
+712604133,Blue,$80K - $120K,54,1736,48,0.371,67,48 transactions in 12 months; activity at 0.371x of Q1; 3 product(s); 4 contacts with the bank
+814513008,Blue,$80K - $120K,38,1735,43,0.387,60,43 transactions in 12 months; activity at 0.387x of Q1; 3 inactive months
+766006758,Blue,$60K - $80K,63,1734,38,0.583,52,38 transactions in 12 months; activity at 0.583x of Q1; 3 product(s); 4 contacts with the bank
+821370858,Blue,$40K - $60K,39,1734,39,0.625,53,39 transactions in 12 months; activity at 0.625x of Q1; 4 contacts with the bank; 3 inactive months
+718699683,Silver,$80K - $120K,48,1733,54,0.636,55,54 transactions in 12 months; activity at 0.636x of Q1; no revolving balance
+811095483,Silver,$40K - $60K,48,1732,35,0.458,59,35 transactions in 12 months; activity at 0.458x of Q1; 3 product(s)
+712757808,Blue,Less than $40K,33,1731,40,0.739,53,40 transactions in 12 months; no revolving balance; 4 contacts with the bank
+715702758,Blue,Less than $40K,38,1731,29,0.611,60,29 transactions in 12 months; activity at 0.611x of Q1; no revolving balance; 3 inactive months
+805259733,Blue,Unknown,55,1731,46,0.586,63,46 transactions in 12 months; activity at 0.586x of Q1; no revolving balance; 4 contacts with the bank
+716378658,Blue,Less than $40K,55,1725,41,0.414,55,41 transactions in 12 months; activity at 0.414x of Q1
+814995933,Blue,Less than $40K,58,1724,45,0.452,60,45 transactions in 12 months; activity at 0.452x of Q1; 3 inactive months
+719621958,Blue,$60K - $80K,43,1720,40,0.379,74,40 transactions in 12 months; activity at 0.379x of Q1; no revolving balance; 3 product(s)
+751450008,Blue,$40K - $60K,41,1720,42,0.556,52,42 transactions in 12 months; activity at 0.556x of Q1; 3 product(s); 4 contacts with the bank
+713110908,Blue,Less than $40K,30,1719,45,0.607,64,45 transactions in 12 months; activity at 0.607x of Q1; 3 product(s); 5 contacts with the bank; 6 inactive months
+714851058,Blue,$40K - $60K,31,1718,42,0.448,64,42 transactions in 12 months; activity at 0.448x of Q1; 3 product(s); 3 inactive months
+718082208,Blue,$40K - $60K,37,1717,50,0.667,53,50 transactions in 12 months; activity at 0.667x of Q1; 4 contacts with the bank; 3 inactive months
+716375883,Blue,Unknown,53,1716,38,0.462,55,38 transactions in 12 months; activity at 0.462x of Q1
+779895108,Blue,$80K - $120K,39,1711,36,0.440,63,36 transactions in 12 months; activity at 0.440x of Q1; 4 contacts with the bank
+787430733,Blue,$40K - $60K,56,1706,27,0.227,60,27 transactions in 12 months; activity at 0.227x of Q1; 3 inactive months
+717180633,Blue,$40K - $60K,59,1704,35,0.458,55,35 transactions in 12 months; activity at 0.458x of Q1
+716149383,Blue,$60K - $80K,62,1703,48,0.371,60,48 transactions in 12 months; activity at 0.371x of Q1; 3 inactive months
+711802758,Blue,$40K - $60K,63,1700,42,0.355,55,42 transactions in 12 months; activity at 0.355x of Q1
+819258408,Blue,Less than $40K,47,1698,41,0.367,63,41 transactions in 12 months; activity at 0.367x of Q1; 4 contacts with the bank
+709379283,Blue,$60K - $80K,39,1697,40,1.105,57,40 transactions in 12 months; no revolving balance; 3 product(s); 4 contacts with the bank
+709361058,Blue,$60K - $80K,35,1691,47,0.516,55,47 transactions in 12 months; activity at 0.516x of Q1; no revolving balance
+717595908,Blue,$60K - $80K,54,1688,45,0.452,55,45 transactions in 12 months; activity at 0.452x of Q1
+711878733,Blue,$60K - $80K,60,1685,45,0.364,59,45 transactions in 12 months; activity at 0.364x of Q1; 3 product(s)
+814086333,Blue,$40K - $60K,36,1685,44,0.375,63,44 transactions in 12 months; activity at 0.375x of Q1; 4 contacts with the bank
+710109633,Blue,$60K - $80K,39,1683,34,0.478,60,34 transactions in 12 months; activity at 0.478x of Q1; 3 inactive months
+808169358,Blue,$40K - $60K,57,1683,50,0.471,68,50 transactions in 12 months; activity at 0.471x of Q1; 4 contacts with the bank; 3 inactive months
+818045958,Blue,$40K - $60K,46,1682,46,0.438,60,46 transactions in 12 months; activity at 0.438x of Q1; 3 inactive months
+713834358,Blue,Less than $40K,36,1679,32,0.455,68,32 transactions in 12 months; activity at 0.455x of Q1; 4 contacts with the bank; 3 inactive months
+715279683,Blue,$40K - $60K,52,1679,39,0.500,63,39 transactions in 12 months; activity at 0.500x of Q1; no revolving balance; 4 contacts with the bank
+714550383,Blue,$40K - $60K,46,1678,40,1.000,50,40 transactions in 12 months; no revolving balance; 3 inactive months
+716129208,Blue,$40K - $60K,37,1678,36,0.800,54,36 transactions in 12 months; no revolving balance; 3 product(s); 3 inactive months
+714534108,Blue,$40K - $60K,45,1675,47,0.469,55,47 transactions in 12 months; activity at 0.469x of Q1
+779138883,Blue,$60K - $80K,50,1673,44,0.257,83,44 transactions in 12 months; activity at 0.257x of Q1; no revolving balance; 4 contacts with the bank; 3 inactive months
+716797758,Blue,Less than $40K,53,1670,33,0.650,67,33 transactions in 12 months; activity at 0.650x of Q1; no revolving balance; 3 product(s); 4 contacts with the bank
+715078383,Blue,Unknown,64,1667,47,0.469,59,47 transactions in 12 months; activity at 0.469x of Q1; 3 product(s)
+714709983,Blue,Less than $40K,43,1665,44,0.375,63,44 transactions in 12 months; activity at 0.375x of Q1; 4 contacts with the bank
+718726833,Blue,$80K - $120K,39,1665,36,0.636,63,36 transactions in 12 months; activity at 0.636x of Q1; no revolving balance; 4 contacts with the bank
+719358333,Blue,$40K - $60K,36,1663,33,0.320,67,33 transactions in 12 months; activity at 0.320x of Q1; 3 product(s); 4 contacts with the bank
+721385433,Blue,Less than $40K,64,1662,39,0.625,57,39 transactions in 12 months; activity at 0.625x of Q1; 3 product(s); 4 contacts with the bank; 3 inactive months
+813990483,Blue,Less than $40K,27,1662,32,0.391,55,32 transactions in 12 months; activity at 0.391x of Q1
+708112008,Blue,$80K - $120K,56,1661,35,0.296,55,35 transactions in 12 months; activity at 0.296x of Q1
+716819958,Blue,$60K - $80K,60,1661,35,0.400,59,35 transactions in 12 months; activity at 0.400x of Q1; 3 product(s)
+711297483,Silver,Less than $40K,47,1658,38,0.357,60,38 transactions in 12 months; activity at 0.357x of Q1; 4 inactive months
+716944983,Blue,$120K +,61,1658,27,0.500,53,27 transactions in 12 months; activity at 0.500x of Q1; 4 contacts with the bank; 3 inactive months
+715898058,Blue,$120K +,53,1656,41,0.367,70,41 transactions in 12 months; activity at 0.367x of Q1; no revolving balance
+720484908,Blue,$40K - $60K,65,1655,27,1.250,50,27 transactions in 12 months; no revolving balance; 3 inactive months
+709224858,Blue,$80K - $120K,53,1652,40,0.481,55,40 transactions in 12 months; activity at 0.481x of Q1
+714529233,Blue,Less than $40K,36,1652,41,0.367,59,41 transactions in 12 months; activity at 0.367x of Q1; 3 product(s)
+711405333,Blue,$80K - $120K,52,1651,43,0.344,55,43 transactions in 12 months; activity at 0.344x of Q1
+788783133,Blue,Less than $40K,58,1649,29,0.381,60,29 transactions in 12 months; activity at 0.381x of Q1; 3 inactive months
+783387783,Blue,$60K - $80K,55,1647,53,0.472,60,53 transactions in 12 months; activity at 0.472x of Q1; 5 inactive months
+710975883,Blue,Less than $40K,51,1645,30,0.429,59,30 transactions in 12 months; activity at 0.429x of Q1; 3 product(s)
+717385983,Blue,Less than $40K,30,1645,30,0.667,60,30 transactions in 12 months; activity at 0.667x of Q1; no revolving balance; 6 inactive months
+711050058,Blue,$40K - $60K,33,1644,45,0.731,53,45 transactions in 12 months; no revolving balance; 4 contacts with the bank
+718587858,Blue,$60K - $80K,39,1642,39,0.625,52,39 transactions in 12 months; activity at 0.625x of Q1; 3 product(s); 4 contacts with the bank
+771976683,Blue,Unknown,54,1640,44,0.333,64,44 transactions in 12 months; activity at 0.333x of Q1; 3 product(s); 3 inactive months
+719648358,Blue,$80K - $120K,50,1636,36,0.385,64,36 transactions in 12 months; activity at 0.385x of Q1; 3 product(s); 3 inactive months
+709212183,Blue,Less than $40K,53,1634,53,0.472,55,53 transactions in 12 months; activity at 0.472x of Q1
+709916058,Blue,$60K - $80K,58,1631,40,0.290,59,40 transactions in 12 months; activity at 0.290x of Q1; 3 product(s)
+711157833,Blue,$40K - $60K,56,1631,41,0.323,55,41 transactions in 12 months; activity at 0.323x of Q1
+771086208,Blue,Less than $40K,57,1629,43,0.344,72,43 transactions in 12 months; activity at 0.344x of Q1; 3 product(s); 4 contacts with the bank; 4 inactive months
+709852908,Blue,Less than $40K,44,1628,37,0.542,60,37 transactions in 12 months; activity at 0.542x of Q1; no revolving balance; 3 inactive months
+780094008,Blue,$120K +,55,1624,40,0.429,60,40 transactions in 12 months; activity at 0.429x of Q1; 3 inactive months
+720799608,Blue,$40K - $60K,57,1621,32,0.391,55,32 transactions in 12 months; activity at 0.391x of Q1
+789530208,Blue,Less than $40K,54,1619,37,0.480,55,37 transactions in 12 months; activity at 0.480x of Q1
+717321783,Blue,$60K - $80K,50,1617,47,0.424,55,47 transactions in 12 months; activity at 0.424x of Q1
+708193008,Blue,$80K - $120K,41,1616,43,0.654,72,43 transactions in 12 months; activity at 0.654x of Q1; no revolving balance; 3 product(s); 4 contacts with the bank; 3 inactive months
+710782458,Blue,$40K - $60K,31,1615,36,0.333,70,36 transactions in 12 months; activity at 0.333x of Q1; 5 contacts with the bank
+718867683,Blue,Less than $40K,64,1613,43,0.344,68,43 transactions in 12 months; activity at 0.344x of Q1; 4 contacts with the bank; 3 inactive months
+714311583,Blue,Unknown,46,1610,43,0.387,60,43 transactions in 12 months; activity at 0.387x of Q1; 3 inactive months
+778627983,Blue,Unknown,40,1610,49,0.400,59,49 transactions in 12 months; activity at 0.400x of Q1; 3 product(s)
+714496083,Blue,$60K - $80K,51,1609,28,0.474,55,28 transactions in 12 months; activity at 0.474x of Q1
+719161683,Blue,Unknown,64,1607,44,0.419,63,44 transactions in 12 months; activity at 0.419x of Q1; 4 contacts with the bank
+717469158,Blue,$80K - $120K,46,1606,54,0.421,60,54 transactions in 12 months; activity at 0.421x of Q1; 3 inactive months
+715041333,Blue,$60K - $80K,39,1605,43,0.344,59,43 transactions in 12 months; activity at 0.344x of Q1; 3 product(s)
+708459633,Blue,$60K - $80K,38,1604,42,0.448,55,42 transactions in 12 months; activity at 0.448x of Q1
+771032658,Blue,$80K - $120K,54,1604,39,0.444,64,39 transactions in 12 months; activity at 0.444x of Q1; 3 product(s); 3 inactive months
+716918508,Blue,$40K - $60K,39,1602,49,0.441,60,49 transactions in 12 months; activity at 0.441x of Q1; 3 inactive months
+711327558,Blue,$40K - $60K,38,1600,45,0.406,64,45 transactions in 12 months; activity at 0.406x of Q1; 3 product(s); 3 inactive months
+718876683,Blue,Less than $40K,43,1600,32,0.455,55,32 transactions in 12 months; activity at 0.455x of Q1
+803148033,Blue,$80K - $120K,54,1599,38,0.652,55,38 transactions in 12 months; activity at 0.652x of Q1; 5 contacts with the bank
+710180958,Blue,$40K - $60K,43,1598,31,0.476,55,31 transactions in 12 months; activity at 0.476x of Q1
+778399008,Blue,$80K - $120K,50,1598,45,0.324,79,45 transactions in 12 months; activity at 0.324x of Q1; no revolving balance; 3 product(s); 4 inactive months
+713536158,Blue,Less than $40K,65,1597,31,0.722,50,31 transactions in 12 months; no revolving balance; 3 inactive months
+772202058,Blue,Less than $40K,64,1597,37,0.542,57,37 transactions in 12 months; activity at 0.542x of Q1; 3 product(s); 4 contacts with the bank; 3 inactive months
+714522258,Blue,Less than $40K,56,1596,37,0.423,60,37 transactions in 12 months; activity at 0.423x of Q1; 3 inactive months
+785387883,Blue,$40K - $60K,47,1594,47,0.382,60,47 transactions in 12 months; activity at 0.382x of Q1; 3 inactive months
+808964433,Blue,Less than $40K,46,1594,45,0.452,55,45 transactions in 12 months; activity at 0.452x of Q1
+717643608,Blue,$80K - $120K,48,1593,36,0.333,64,36 transactions in 12 months; activity at 0.333x of Q1; 3 product(s); 3 inactive months
+827360883,Blue,Unknown,47,1593,46,0.484,60,46 transactions in 12 months; activity at 0.484x of Q1; 3 inactive months
+773288958,Blue,$60K - $80K,38,1592,30,0.429,60,30 transactions in 12 months; activity at 0.429x of Q1; 3 inactive months
+713650683,Blue,Less than $40K,65,1591,37,0.321,63,37 transactions in 12 months; activity at 0.321x of Q1; 4 contacts with the bank
+716529258,Blue,$80K - $120K,42,1591,35,0.750,58,35 transactions in 12 months; no revolving balance; 4 contacts with the bank; 3 inactive months
+713533983,Blue,$120K +,56,1590,33,0.320,68,33 transactions in 12 months; activity at 0.320x of Q1; 4 contacts with the bank; 3 inactive months
+767695083,Blue,$80K - $120K,50,1590,37,0.370,79,37 transactions in 12 months; activity at 0.370x of Q1; no revolving balance; 3 product(s); 3 inactive months
+714631833,Blue,$60K - $80K,53,1587,38,0.520,52,38 transactions in 12 months; activity at 0.520x of Q1; 3 product(s); 4 contacts with the bank
+720450108,Blue,$40K - $60K,54,1585,37,0.609,55,37 transactions in 12 months; activity at 0.609x of Q1; no revolving balance
+711734508,Blue,$80K - $120K,55,1584,28,0.273,64,28 transactions in 12 months; activity at 0.273x of Q1; 3 product(s); 3 inactive months
+714023808,Blue,Unknown,42,1582,36,0.385,55,36 transactions in 12 months; activity at 0.385x of Q1
+714770808,Blue,Less than $40K,59,1580,54,0.543,64,54 transactions in 12 months; activity at 0.543x of Q1; 3 product(s); 5 contacts with the bank; 3 inactive months
+826478958,Blue,$80K - $120K,52,1578,41,0.414,60,41 transactions in 12 months; activity at 0.414x of Q1; 3 inactive months
+715498308,Blue,$40K - $60K,35,1575,41,0.519,53,41 transactions in 12 months; activity at 0.519x of Q1; 4 contacts with the bank; 3 inactive months
+716647983,Blue,Less than $40K,58,1574,34,0.062,60,34 transactions in 12 months; activity at 0.062x of Q1; 3 inactive months
+714790008,Blue,Less than $40K,38,1572,57,0.357,54,57 transactions in 12 months; activity at 0.357x of Q1; no revolving balance; 3 product(s)
+720923658,Blue,$60K - $80K,48,1570,45,0.452,55,45 transactions in 12 months; activity at 0.452x of Q1
+714151533,Blue,$40K - $60K,55,1569,33,0.269,68,33 transactions in 12 months; activity at 0.269x of Q1; 4 contacts with the bank; 4 inactive months
+780481308,Blue,Unknown,37,1567,33,0.320,59,33 transactions in 12 months; activity at 0.320x of Q1; 3 product(s)
+816533733,Blue,$80K - $120K,50,1567,44,0.467,70,44 transactions in 12 months; activity at 0.467x of Q1; no revolving balance
+716657058,Blue,Less than $40K,43,1566,37,0.542,55,37 transactions in 12 months; activity at 0.542x of Q1; 2 product(s); 3 inactive months
+712868733,Blue,Less than $40K,60,1562,27,0.174,55,27 transactions in 12 months; activity at 0.174x of Q1
+719889408,Blue,Less than $40K,56,1561,39,0.625,55,39 transactions in 12 months; activity at 0.625x of Q1; 5 contacts with the bank
+715800708,Blue,Less than $40K,60,1560,43,0.483,59,43 transactions in 12 months; activity at 0.483x of Q1; 3 product(s)
+720310458,Blue,$120K +,46,1560,49,0.400,55,49 transactions in 12 months; activity at 0.400x of Q1
+718361583,Blue,Unknown,56,1559,44,0.467,94,44 transactions in 12 months; activity at 0.467x of Q1; no revolving balance; 3 product(s); 5 contacts with the bank; 3 inactive months
+759823158,Blue,$60K - $80K,46,1557,49,0.400,60,49 transactions in 12 months; activity at 0.400x of Q1; 3 inactive months
+709541433,Blue,Less than $40K,37,1555,45,0.552,57,45 transactions in 12 months; activity at 0.552x of Q1; 3 product(s); 4 contacts with the bank; 3 inactive months
+712207683,Blue,Less than $40K,38,1555,37,0.480,64,37 transactions in 12 months; activity at 0.480x of Q1; 3 product(s); 3 inactive months
+779956608,Blue,Unknown,41,1555,32,0.684,55,32 transactions in 12 months; activity at 0.684x of Q1; no revolving balance
+720248208,Blue,$60K - $80K,47,1554,26,0.444,60,26 transactions in 12 months; activity at 0.444x of Q1; 3 inactive months
+720611058,Blue,$120K +,40,1550,47,0.621,55,47 transactions in 12 months; activity at 0.621x of Q1; no revolving balance
+719863758,Blue,$40K - $60K,49,1549,34,0.478,55,34 transactions in 12 months; activity at 0.478x of Q1
+711023508,Blue,Unknown,55,1547,30,0.429,60,30 transactions in 12 months; activity at 0.429x of Q1; 4 inactive months
+710813733,Silver,$60K - $80K,48,1546,41,0.577,68,41 transactions in 12 months; activity at 0.577x of Q1; no revolving balance; 4 contacts with the bank; 3 inactive months
+719836083,Blue,$60K - $80K,54,1543,34,0.172,64,34 transactions in 12 months; activity at 0.172x of Q1; 3 product(s); 4 inactive months
+718136283,Blue,$80K - $120K,52,1541,29,0.318,67,29 transactions in 12 months; activity at 0.318x of Q1; 3 product(s); 4 contacts with the bank
+713800158,Blue,$80K - $120K,58,1540,32,0.185,60,32 transactions in 12 months; activity at 0.185x of Q1; 3 inactive months
+720096558,Blue,Less than $40K,55,1540,36,0.286,60,36 transactions in 12 months; activity at 0.286x of Q1; 3 inactive months
+779174133,Blue,$120K +,56,1540,30,0.429,70,30 transactions in 12 months; activity at 0.429x of Q1; 5 contacts with the bank
+710599683,Blue,$80K - $120K,56,1539,17,3.250,54,17 transactions in 12 months; no revolving balance; 3 product(s); 6 inactive months
+806637558,Blue,$60K - $80K,58,1539,40,0.600,70,40 transactions in 12 months; activity at 0.600x of Q1; no revolving balance; 5 contacts with the bank
+788699808,Blue,Unknown,38,1538,43,0.536,55,43 transactions in 12 months; activity at 0.536x of Q1; no revolving balance
+814471983,Blue,$80K - $120K,42,1537,41,1.050,50,41 transactions in 12 months; no revolving balance; 3 inactive months
+713889933,Blue,$40K - $60K,59,1536,44,0.630,55,44 transactions in 12 months; activity at 0.630x of Q1; no revolving balance
+721425558,Blue,$120K +,52,1536,37,0.423,85,37 transactions in 12 months; activity at 0.423x of Q1; no revolving balance; 2 product(s); 3 inactive months
+797468658,Blue,$120K +,53,1536,31,0.476,55,31 transactions in 12 months; activity at 0.476x of Q1
+718623783,Blue,$120K +,56,1535,38,0.267,60,38 transactions in 12 months; activity at 0.267x of Q1; 3 inactive months
+780662133,Blue,$60K - $80K,39,1534,35,0.591,60,35 transactions in 12 months; activity at 0.591x of Q1; 5 contacts with the bank; 3 inactive months
+789435783,Blue,$40K - $60K,39,1532,26,0.300,55,26 transactions in 12 months; activity at 0.300x of Q1
+709793133,Blue,$40K - $60K,43,1531,37,0.233,63,37 transactions in 12 months; activity at 0.233x of Q1; 4 contacts with the bank
+772086408,Blue,$80K - $120K,38,1527,35,0.207,63,35 transactions in 12 months; activity at 0.207x of Q1; 4 contacts with the bank
+788862333,Blue,Less than $40K,38,1527,32,0.455,70,32 transactions in 12 months; activity at 0.455x of Q1; no revolving balance
+826775058,Blue,Less than $40K,43,1520,36,0.440,55,36 transactions in 12 months; activity at 0.440x of Q1
+769411758,Blue,$60K - $80K,43,1518,39,0.625,53,39 transactions in 12 months; activity at 0.625x of Q1; 4 contacts with the bank; 3 inactive months
+715389708,Blue,Less than $40K,36,1516,32,0.391,60,32 transactions in 12 months; activity at 0.391x of Q1; 3 inactive months
+778992108,Blue,$120K +,57,1516,29,1.636,50,29 transactions in 12 months; no revolving balance; 3 inactive months
+771429408,Blue,$80K - $120K,54,1515,31,0.476,60,31 transactions in 12 months; activity at 0.476x of Q1; 3 inactive months
+779241783,Blue,$40K - $60K,67,1512,38,0.407,60,38 transactions in 12 months; activity at 0.407x of Q1; 3 inactive months
+711668283,Blue,$80K - $120K,48,1511,35,0.207,60,35 transactions in 12 months; activity at 0.207x of Q1; 6 inactive months
+714306258,Blue,$60K - $80K,56,1509,44,0.467,59,44 transactions in 12 months; activity at 0.467x of Q1; 3 product(s)
+771649083,Blue,$80K - $120K,63,1508,30,0.429,72,30 transactions in 12 months; activity at 0.429x of Q1; 3 product(s); 4 contacts with the bank; 3 inactive months
+710383158,Silver,$80K - $120K,49,1506,47,0.516,55,47 transactions in 12 months; activity at 0.516x of Q1; no revolving balance
+768364233,Blue,$40K - $60K,59,1505,33,0.320,70,33 transactions in 12 months; activity at 0.320x of Q1; 5 contacts with the bank
+774437583,Blue,$60K - $80K,55,1504,38,0.357,63,38 transactions in 12 months; activity at 0.357x of Q1; 4 contacts with the bank
+794632308,Silver,$60K - $80K,40,1504,35,0.296,60,35 transactions in 12 months; activity at 0.296x of Q1; 3 inactive months
+820353558,Blue,$40K - $60K,41,1503,34,0.478,55,34 transactions in 12 months; activity at 0.478x of Q1
+719078283,Blue,Less than $40K,57,1501,35,0.591,53,35 transactions in 12 months; activity at 0.591x of Q1; 4 contacts with the bank; 3 inactive months
+793550958,Blue,Less than $40K,47,1501,40,0.739,58,40 transactions in 12 months; no revolving balance; 4 contacts with the bank; 3 inactive months
+811980858,Blue,$60K - $80K,36,1501,35,0.667,55,35 transactions in 12 months; activity at 0.667x of Q1; no revolving balance
+716966808,Blue,$80K - $120K,47,1497,35,0.250,60,35 transactions in 12 months; activity at 0.250x of Q1; 3 inactive months
+813200058,Blue,$40K - $60K,63,1497,27,0.350,70,27 transactions in 12 months; activity at 0.350x of Q1; 5 contacts with the bank
+816829608,Blue,$80K - $120K,44,1495,39,0.393,70,39 transactions in 12 months; activity at 0.393x of Q1; no revolving balance
+787565433,Blue,$80K - $120K,53,1494,36,0.286,63,36 transactions in 12 months; activity at 0.286x of Q1; 4 contacts with the bank
+711466533,Blue,Less than $40K,43,1489,45,0.324,55,45 transactions in 12 months; activity at 0.324x of Q1
+719229708,Blue,$40K - $60K,41,1489,32,0.455,60,32 transactions in 12 months; activity at 0.455x of Q1; 3 inactive months
+720998358,Silver,$120K +,52,1489,38,0.357,64,38 transactions in 12 months; activity at 0.357x of Q1; 3 product(s); 3 inactive months
+714473658,Blue,$40K - $60K,42,1488,26,0.368,55,26 transactions in 12 months; activity at 0.368x of Q1
+715216908,Blue,$80K - $120K,48,1486,32,0.143,68,32 transactions in 12 months; activity at 0.143x of Q1; 4 contacts with the bank; 3 inactive months
+720814233,Blue,$80K - $120K,45,1485,38,0.462,60,38 transactions in 12 months; activity at 0.462x of Q1; 3 inactive months
+720244983,Blue,$40K - $60K,40,1482,42,0.312,55,42 transactions in 12 months; activity at 0.312x of Q1
+797234508,Silver,$60K - $80K,51,1481,20,0.333,82,20 transactions in 12 months; activity at 0.333x of Q1; no revolving balance; 3 product(s); 4 contacts with the bank
+807964908,Blue,$60K - $80K,41,1481,45,0.452,55,45 transactions in 12 months; activity at 0.452x of Q1
+716029158,Blue,$60K - $80K,59,1480,35,0.458,75,35 transactions in 12 months; activity at 0.458x of Q1; 5 contacts with the bank; 4 inactive months
+721014858,Blue,Less than $40K,61,1479,28,0.217,55,28 transactions in 12 months; activity at 0.217x of Q1
+713128833,Blue,$60K - $80K,49,1478,38,0.267,60,38 transactions in 12 months; activity at 0.267x of Q1; 3 inactive months
+713108433,Blue,$80K - $120K,53,1476,37,0.423,68,37 transactions in 12 months; activity at 0.423x of Q1; 4 contacts with the bank; 4 inactive months
+779993208,Blue,Less than $40K,38,1475,27,1.700,54,27 transactions in 12 months; no revolving balance; 3 product(s); 3 inactive months
+718162908,Blue,$80K - $120K,55,1472,48,0.412,59,48 transactions in 12 months; activity at 0.412x of Q1; 3 product(s)
+709230708,Blue,Less than $40K,56,1470,42,0.235,59,42 transactions in 12 months; activity at 0.235x of Q1; 3 product(s)
+715884858,Blue,$80K - $120K,38,1470,28,0.400,60,28 transactions in 12 months; activity at 0.400x of Q1; 3 inactive months
+711028308,Blue,Less than $40K,44,1468,29,0.381,70,29 transactions in 12 months; activity at 0.381x of Q1; no revolving balance
+712763808,Blue,$60K - $80K,38,1468,36,0.241,64,36 transactions in 12 months; activity at 0.241x of Q1; 3 product(s); 3 inactive months
+769425858,Blue,$60K - $80K,45,1468,26,0.625,55,26 transactions in 12 months; activity at 0.625x of Q1; no revolving balance
+779058108,Blue,$60K - $80K,49,1468,23,0.353,55,23 transactions in 12 months; activity at 0.353x of Q1
+779209083,Blue,$40K - $60K,56,1468,32,0.231,63,32 transactions in 12 months; activity at 0.231x of Q1; 4 contacts with the bank
+789368658,Blue,$80K - $120K,57,1468,30,0.304,55,30 transactions in 12 months; activity at 0.304x of Q1
+714460683,Blue,Less than $40K,65,1467,29,0.706,54,29 transactions in 12 months; 3 product(s); 5 contacts with the bank; 3 inactive months
+714107958,Blue,$40K - $60K,45,1465,34,0.619,60,34 transactions in 12 months; activity at 0.619x of Q1; no revolving balance; 4 inactive months
+720916683,Blue,$80K - $120K,41,1465,31,0.476,60,31 transactions in 12 months; activity at 0.476x of Q1; 3 inactive months
+770721858,Blue,Less than $40K,65,1463,31,0.632,59,31 transactions in 12 months; activity at 0.632x of Q1; 3 product(s); 5 contacts with the bank
+717124983,Blue,$40K - $60K,62,1459,20,0.538,59,20 transactions in 12 months; activity at 0.538x of Q1; no revolving balance; 3 product(s)
+819409608,Blue,Less than $40K,39,1457,43,0.387,83,43 transactions in 12 months; activity at 0.387x of Q1; no revolving balance; 4 contacts with the bank; 3 inactive months
+716460933,Blue,$120K +,51,1456,44,0.294,63,44 transactions in 12 months; activity at 0.294x of Q1; 4 contacts with the bank
+721347408,Blue,Less than $40K,55,1456,39,0.444,55,39 transactions in 12 months; activity at 0.444x of Q1
+713972658,Blue,Unknown,56,1454,43,0.433,64,43 transactions in 12 months; activity at 0.433x of Q1; 3 product(s); 3 inactive months
+789970233,Blue,Less than $40K,54,1454,30,0.250,55,30 transactions in 12 months; activity at 0.250x of Q1
+710251608,Blue,Less than $40K,62,1453,27,0.350,72,27 transactions in 12 months; activity at 0.350x of Q1; 3 product(s); 4 contacts with the bank; 3 inactive months
+780276258,Blue,$120K +,53,1452,37,0.276,59,37 transactions in 12 months; activity at 0.276x of Q1; 3 product(s)
+712392108,Blue,$60K - $80K,51,1451,25,0.667,52,25 transactions in 12 months; activity at 0.667x of Q1; 3 product(s); 4 contacts with the bank
+715168983,Blue,Less than $40K,47,1451,37,0.194,70,37 transactions in 12 months; activity at 0.194x of Q1; no revolving balance
+717648783,Blue,$80K - $120K,63,1449,28,0.217,55,28 transactions in 12 months; activity at 0.217x of Q1
+708095133,Blue,$120K +,43,1448,29,0.381,55,29 transactions in 12 months; activity at 0.381x of Q1
+778706508,Blue,$60K - $80K,43,1448,30,0.875,62,30 transactions in 12 months; no revolving balance; 3 product(s); 4 contacts with the bank; 5 inactive months
+808909008,Blue,Less than $40K,61,1448,31,0.292,83,31 transactions in 12 months; activity at 0.292x of Q1; no revolving balance; 4 contacts with the bank; 3 inactive months
+755262933,Blue,$60K - $80K,56,1446,38,0.810,58,38 transactions in 12 months; no revolving balance; 4 contacts with the bank; 3 inactive months
+712710708,Blue,$40K - $60K,55,1445,40,0.290,55,40 transactions in 12 months; activity at 0.290x of Q1
+772155108,Blue,Less than $40K,62,1445,38,0.310,83,38 transactions in 12 months; activity at 0.310x of Q1; no revolving balance; 4 contacts with the bank; 3 inactive months
+772353408,Blue,$40K - $60K,43,1441,43,0.387,68,43 transactions in 12 months; activity at 0.387x of Q1; 4 contacts with the bank; 3 inactive months
+713172408,Blue,$80K - $120K,54,1440,37,0.423,63,37 transactions in 12 months; activity at 0.423x of Q1; 4 contacts with the bank
+710519433,Blue,$80K - $120K,48,1439,40,0.481,59,40 transactions in 12 months; activity at 0.481x of Q1; 3 product(s)
+711643458,Blue,Less than $40K,50,1439,41,1.050,58,41 transactions in 12 months; no revolving balance; 4 contacts with the bank; 3 inactive months
+737925558,Blue,$40K - $60K,64,1439,42,0.355,59,42 transactions in 12 months; activity at 0.355x of Q1; 3 product(s)
+799471833,Blue,$120K +,45,1435,38,0.462,55,38 transactions in 12 months; activity at 0.462x of Q1
+711711483,Blue,$80K - $120K,61,1433,40,0.481,55,40 transactions in 12 months; activity at 0.481x of Q1
+714451833,Blue,Less than $40K,45,1431,34,0.545,55,34 transactions in 12 months; activity at 0.545x of Q1; no revolving balance
+715511658,Blue,$40K - $60K,49,1431,27,0.688,67,27 transactions in 12 months; activity at 0.688x of Q1; no revolving balance; 3 product(s); 4 contacts with the bank
+714321408,Blue,$40K - $60K,65,1429,32,0.455,55,32 transactions in 12 months; activity at 0.455x of Q1
+778908783,Blue,$80K - $120K,52,1427,25,0.667,57,25 transactions in 12 months; activity at 0.667x of Q1; 3 product(s); 4 contacts with the bank; 3 inactive months
+779888658,Blue,$80K - $120K,56,1426,38,0.462,55,38 transactions in 12 months; activity at 0.462x of Q1
+786557358,Blue,Less than $40K,44,1424,37,0.028,63,37 transactions in 12 months; activity at 0.028x of Q1; 4 contacts with the bank
+708579633,Gold,$40K - $60K,40,1421,34,0.308,55,34 transactions in 12 months; activity at 0.308x of Q1
+710947683,Blue,Less than $40K,64,1420,31,0.348,60,31 transactions in 12 months; activity at 0.348x of Q1; 3 inactive months
+714013083,Blue,$40K - $60K,63,1420,32,0.455,63,32 transactions in 12 months; activity at 0.455x of Q1; 4 contacts with the bank
+710070183,Blue,Less than $40K,53,1419,38,0.357,59,38 transactions in 12 months; activity at 0.357x of Q1; 3 product(s)
+785114808,Silver,$40K - $60K,46,1419,30,0.667,55,30 transactions in 12 months; activity at 0.667x of Q1; no revolving balance
+716924058,Blue,$40K - $60K,58,1417,25,0.250,59,25 transactions in 12 months; activity at 0.250x of Q1; 3 product(s)
+798110358,Blue,$40K - $60K,64,1417,35,0.591,63,35 transactions in 12 months; activity at 0.591x of Q1; no revolving balance; 4 contacts with the bank
+721117533,Blue,Less than $40K,46,1415,45,0.406,64,45 transactions in 12 months; activity at 0.406x of Q1; 3 product(s); 3 inactive months
+712813458,Blue,$120K +,49,1414,35,0.250,55,35 transactions in 12 months; activity at 0.250x of Q1
+717728808,Blue,Less than $40K,39,1414,40,0.333,59,40 transactions in 12 months; activity at 0.333x of Q1; 3 product(s)
+789987183,Blue,$80K - $120K,53,1413,37,0.370,68,37 transactions in 12 months; activity at 0.370x of Q1; 4 contacts with the bank; 4 inactive months
+813952233,Blue,Less than $40K,44,1413,46,0.394,63,46 transactions in 12 months; activity at 0.394x of Q1; 4 contacts with the bank
+791839233,Blue,Unknown,42,1411,28,0.474,60,28 transactions in 12 months; activity at 0.474x of Q1; 3 inactive months
+708813033,Blue,$40K - $60K,47,1409,37,0.370,60,37 transactions in 12 months; activity at 0.370x of Q1; 3 inactive months
+710997183,Gold,$60K - $80K,46,1409,39,0.345,64,39 transactions in 12 months; activity at 0.345x of Q1; 3 product(s); 3 inactive months
+720241758,Blue,$80K - $120K,55,1409,25,0.250,59,25 transactions in 12 months; activity at 0.250x of Q1; 3 product(s)
+721022433,Blue,$60K - $80K,44,1409,35,0.167,55,35 transactions in 12 months; activity at 0.167x of Q1
+789266208,Blue,$80K - $120K,56,1408,28,0.273,59,28 transactions in 12 months; activity at 0.273x of Q1; 3 product(s)
+715318008,Blue,Less than $40K,55,1407,43,0.483,55,43 transactions in 12 months; activity at 0.483x of Q1
+772303458,Blue,$40K - $60K,62,1407,44,0.467,64,44 transactions in 12 months; activity at 0.467x of Q1; 3 product(s); 3 inactive months
+712634133,Blue,Less than $40K,54,1406,37,0.423,63,37 transactions in 12 months; activity at 0.423x of Q1; 4 contacts with the bank
+721502958,Blue,$120K +,54,1406,31,0.240,60,31 transactions in 12 months; activity at 0.240x of Q1; 3 inactive months
+771073908,Blue,$40K - $60K,62,1406,27,0.500,55,27 transactions in 12 months; activity at 0.500x of Q1; no revolving balance
+713366583,Blue,Less than $40K,63,1405,40,0.481,55,40 transactions in 12 months; activity at 0.481x of Q1
+716999883,Blue,$80K - $120K,51,1405,43,0.387,55,43 transactions in 12 months; activity at 0.387x of Q1
+710574558,Blue,$80K - $120K,47,1403,40,0.429,60,40 transactions in 12 months; activity at 0.429x of Q1; 3 inactive months
+714618333,Blue,Unknown,39,1402,35,0.667,52,35 transactions in 12 months; activity at 0.667x of Q1; 3 product(s); 4 contacts with the bank
+715079208,Blue,$80K - $120K,54,1401,35,0.458,63,35 transactions in 12 months; activity at 0.458x of Q1; 4 contacts with the bank
+717100833,Blue,Less than $40K,37,1401,31,0.722,50,31 transactions in 12 months; no revolving balance; 6 inactive months
+713511108,Blue,$40K - $60K,61,1397,43,0.483,68,43 transactions in 12 months; activity at 0.483x of Q1; 4 contacts with the bank; 3 inactive months
+715764483,Blue,Less than $40K,53,1397,33,0.500,52,33 transactions in 12 months; activity at 0.500x of Q1; 3 product(s); 4 contacts with the bank
+720371733,Blue,Less than $40K,58,1395,39,0.345,60,39 transactions in 12 months; activity at 0.345x of Q1; 3 inactive months
+780557658,Blue,Unknown,63,1395,37,0.609,60,37 transactions in 12 months; activity at 0.609x of Q1; no revolving balance; 3 inactive months
+820355433,Blue,$40K - $60K,43,1395,34,0.259,70,34 transactions in 12 months; activity at 0.259x of Q1; no revolving balance
+712973733,Blue,$60K - $80K,58,1393,38,0.462,59,38 transactions in 12 months; activity at 0.462x of Q1; 3 product(s)
+721051908,Blue,$60K - $80K,45,1393,32,0.455,74,32 transactions in 12 months; activity at 0.455x of Q1; no revolving balance; 3 product(s)
+710404533,Blue,$80K - $120K,50,1391,40,0.212,55,40 transactions in 12 months; activity at 0.212x of Q1
+789875883,Blue,Less than $40K,41,1391,45,0.364,55,45 transactions in 12 months; activity at 0.364x of Q1
+711782733,Blue,$40K - $60K,55,1390,24,0.263,64,24 transactions in 12 months; activity at 0.263x of Q1; 3 product(s); 3 inactive months
+719518308,Blue,$80K - $120K,48,1390,23,0.769,53,23 transactions in 12 months; no revolving balance; 4 contacts with the bank
+738749733,Blue,Unknown,57,1390,30,0.250,60,30 transactions in 12 months; activity at 0.250x of Q1; 3 inactive months
+714173808,Blue,Less than $40K,44,1389,34,0.478,55,34 transactions in 12 months; activity at 0.478x of Q1
+719776608,Blue,$80K - $120K,50,1388,41,0.464,74,41 transactions in 12 months; activity at 0.464x of Q1; no revolving balance; 3 product(s)
+716462658,Blue,$80K - $120K,47,1387,36,0.333,74,36 transactions in 12 months; activity at 0.333x of Q1; no revolving balance; 3 product(s)
+772264383,Blue,$120K +,44,1385,50,0.515,55,50 transactions in 12 months; activity at 0.515x of Q1; no revolving balance
+712072908,Blue,$80K - $120K,48,1382,40,0.290,60,40 transactions in 12 months; activity at 0.290x of Q1; 3 inactive months
+717806133,Blue,$60K - $80K,40,1382,31,1.067,50,31 transactions in 12 months; no revolving balance; 3 inactive months
+713908683,Blue,$80K - $120K,51,1381,33,0.435,55,33 transactions in 12 months; activity at 0.435x of Q1
+716343408,Blue,$80K - $120K,46,1381,40,0.481,59,40 transactions in 12 months; activity at 0.481x of Q1; 3 product(s)
+713670333,Blue,Less than $40K,60,1378,27,0.421,60,27 transactions in 12 months; activity at 0.421x of Q1; 3 inactive months
+715973583,Blue,$120K +,56,1378,30,0.429,60,30 transactions in 12 months; activity at 0.429x of Q1; 3 inactive months
+717912483,Blue,$80K - $120K,43,1376,35,0.591,55,35 transactions in 12 months; activity at 0.591x of Q1; no revolving balance
+711840408,Blue,Less than $40K,64,1375,30,0.364,68,30 transactions in 12 months; activity at 0.364x of Q1; 4 contacts with the bank; 3 inactive months
+718777008,Blue,$80K - $120K,59,1374,32,0.391,55,32 transactions in 12 months; activity at 0.391x of Q1
+712370208,Blue,$60K - $80K,48,1371,37,0.423,59,37 transactions in 12 months; activity at 0.423x of Q1; 3 product(s)
+717831783,Blue,Less than $40K,58,1371,38,0.407,72,38 transactions in 12 months; activity at 0.407x of Q1; 3 product(s); 4 contacts with the bank; 3 inactive months
+715859058,Blue,$120K +,54,1369,37,0.542,53,37 transactions in 12 months; activity at 0.542x of Q1; 4 contacts with the bank; 3 inactive months
+783554958,Blue,$120K +,58,1368,30,0.364,70,30 transactions in 12 months; activity at 0.364x of Q1; no revolving balance
+788900883,Blue,Less than $40K,51,1368,38,0.407,59,38 transactions in 12 months; activity at 0.407x of Q1; 3 product(s)
+718426533,Blue,$60K - $80K,42,1364,32,0.684,55,32 transactions in 12 months; activity at 0.684x of Q1; no revolving balance
+717627333,Blue,$40K - $60K,53,1363,37,0.370,63,37 transactions in 12 months; activity at 0.370x of Q1; 4 contacts with the bank
+716522583,Blue,Less than $40K,48,1362,33,0.269,60,33 transactions in 12 months; activity at 0.269x of Q1; 3 inactive months
+719466558,Blue,Unknown,60,1361,34,0.308,74,34 transactions in 12 months; activity at 0.308x of Q1; no revolving balance; 3 product(s)
+720746208,Blue,$80K - $120K,52,1356,33,0.435,55,33 transactions in 12 months; activity at 0.435x of Q1
+813573333,Blue,Less than $40K,60,1354,25,0.316,63,25 transactions in 12 months; activity at 0.316x of Q1; 4 contacts with the bank
+708655983,Blue,Unknown,49,1353,24,0.263,79,24 transactions in 12 months; activity at 0.263x of Q1; no revolving balance; 3 product(s); 3 inactive months
+713992158,Blue,Less than $40K,57,1353,30,0.111,59,30 transactions in 12 months; activity at 0.111x of Q1; 3 product(s)
+715543908,Blue,Less than $40K,52,1352,37,0.370,60,37 transactions in 12 months; activity at 0.370x of Q1; 3 inactive months
+790004883,Blue,$80K - $120K,55,1352,30,0.429,64,30 transactions in 12 months; activity at 0.429x of Q1; 3 product(s); 3 inactive months
+711009708,Blue,$80K - $120K,40,1351,22,0.467,70,22 transactions in 12 months; activity at 0.467x of Q1; no revolving balance
+779749908,Gold,$60K - $80K,48,1350,32,0.455,65,32 transactions in 12 months; activity at 0.455x of Q1; 2 product(s)
+718093233,Blue,Less than $40K,55,1349,47,0.880,54,47 transactions in 12 months; no revolving balance; 3 product(s); 3 inactive months
+721148358,Blue,Unknown,49,1348,27,0.286,70,27 transactions in 12 months; activity at 0.286x of Q1; no revolving balance
+720801033,Blue,Unknown,51,1347,27,0.421,59,27 transactions in 12 months; activity at 0.421x of Q1; 3 product(s)
+710429358,Blue,$40K - $60K,57,1346,30,0.364,55,30 transactions in 12 months; activity at 0.364x of Q1
+711048783,Blue,$80K - $120K,41,1345,34,0.619,64,34 transactions in 12 months; activity at 0.619x of Q1; no revolving balance; 3 product(s); 3 inactive months
+808681158,Blue,$80K - $120K,57,1343,35,0.296,68,35 transactions in 12 months; activity at 0.296x of Q1; 4 contacts with the bank; 6 inactive months
+710916408,Blue,$60K - $80K,57,1342,32,0.391,60,32 transactions in 12 months; activity at 0.391x of Q1; 3 inactive months
+718830183,Blue,$60K - $80K,46,1339,29,0.381,63,29 transactions in 12 months; activity at 0.381x of Q1; 4 contacts with the bank
+803132733,Blue,Less than $40K,54,1339,30,0.364,60,30 transactions in 12 months; activity at 0.364x of Q1; 3 inactive months
+716383683,Blue,Less than $40K,39,1338,28,0.867,58,28 transactions in 12 months; no revolving balance; 4 contacts with the bank; 3 inactive months
+713921058,Blue,Less than $40K,55,1337,25,0.471,55,25 transactions in 12 months; activity at 0.471x of Q1
+773270058,Blue,$80K - $120K,57,1337,27,0.588,55,27 transactions in 12 months; activity at 0.588x of Q1; no revolving balance
+718768158,Blue,$40K - $60K,57,1336,23,0.211,74,23 transactions in 12 months; activity at 0.211x of Q1; no revolving balance; 3 product(s)
+710573808,Blue,$60K - $80K,55,1334,31,0.409,60,31 transactions in 12 months; activity at 0.409x of Q1; 3 inactive months
+710790258,Blue,$80K - $120K,47,1334,35,0.400,60,35 transactions in 12 months; activity at 0.400x of Q1; 3 inactive months
+715640358,Blue,$40K - $60K,43,1334,40,0.429,60,40 transactions in 12 months; activity at 0.429x of Q1; 3 inactive months
+711954558,Blue,$40K - $60K,53,1333,34,0.545,57,34 transactions in 12 months; activity at 0.545x of Q1; 3 product(s); 4 contacts with the bank; 3 inactive months
+718983333,Blue,$80K - $120K,53,1331,30,0.364,55,30 transactions in 12 months; activity at 0.364x of Q1
+709864833,Blue,$60K - $80K,49,1329,26,0.444,59,26 transactions in 12 months; activity at 0.444x of Q1; 3 product(s)
+770632758,Blue,Unknown,50,1328,33,0.571,55,33 transactions in 12 months; activity at 0.571x of Q1; 2 product(s); 3 inactive months
+708828258,Blue,$120K +,55,1327,30,0.304,55,30 transactions in 12 months; activity at 0.304x of Q1
+717828108,Blue,$80K - $120K,57,1327,31,0.409,55,31 transactions in 12 months; activity at 0.409x of Q1
+720076458,Blue,$80K - $120K,57,1327,26,1.000,53,26 transactions in 12 months; no revolving balance; 4 contacts with the bank
+714360033,Blue,$40K - $60K,62,1326,44,0.419,55,44 transactions in 12 months; activity at 0.419x of Q1
+711145008,Blue,$40K - $60K,60,1325,29,0.381,60,29 transactions in 12 months; activity at 0.381x of Q1; 3 inactive months
+717038733,Blue,$60K - $80K,56,1324,38,0.310,60,38 transactions in 12 months; activity at 0.310x of Q1; 3 inactive months
+789337233,Blue,$40K - $60K,63,1323,26,0.444,60,26 transactions in 12 months; activity at 0.444x of Q1; 6 inactive months
+712071708,Blue,Less than $40K,63,1320,35,0.522,53,35 transactions in 12 months; activity at 0.522x of Q1; 4 contacts with the bank; 3 inactive months
+754897008,Blue,$40K - $60K,46,1319,26,0.368,70,26 transactions in 12 months; activity at 0.368x of Q1; 2 product(s); 3 inactive months
+823845783,Blue,$120K +,53,1318,37,0.194,55,37 transactions in 12 months; activity at 0.194x of Q1
+789262683,Blue,$40K - $60K,60,1315,23,0.278,75,23 transactions in 12 months; activity at 0.278x of Q1; no revolving balance; 3 inactive months
+713610033,Blue,$60K - $80K,47,1314,40,0.429,60,40 transactions in 12 months; activity at 0.429x of Q1; 3 inactive months
+772629333,Blue,$40K - $60K,45,1313,30,0.304,60,30 transactions in 12 months; activity at 0.304x of Q1; 4 inactive months
+708344358,Blue,Unknown,53,1311,31,0.476,55,31 transactions in 12 months; activity at 0.476x of Q1
+719392833,Blue,Less than $40K,45,1311,34,0.417,64,34 transactions in 12 months; activity at 0.417x of Q1; 3 product(s); 3 inactive months
+714916758,Blue,$40K - $60K,48,1309,45,0.607,64,45 transactions in 12 months; activity at 0.607x of Q1; no revolving balance; 3 product(s); 3 inactive months
+710789058,Blue,$120K +,55,1308,41,0.414,55,41 transactions in 12 months; activity at 0.414x of Q1
+710108133,Blue,$40K - $60K,54,1307,39,0.393,60,39 transactions in 12 months; activity at 0.393x of Q1; 3 inactive months
+710865633,Silver,Less than $40K,41,1307,29,0.261,55,29 transactions in 12 months; activity at 0.261x of Q1
+714900408,Blue,Less than $40K,41,1306,39,0.500,59,39 transactions in 12 months; activity at 0.500x of Q1; no revolving balance; 3 product(s)
+718561458,Blue,$60K - $80K,54,1306,26,0.238,63,26 transactions in 12 months; activity at 0.238x of Q1; 4 contacts with the bank
+819202533,Blue,$80K - $120K,57,1306,32,0.280,59,32 transactions in 12 months; activity at 0.280x of Q1; 3 product(s)
+720228708,Blue,$120K +,56,1302,27,0.421,55,27 transactions in 12 months; activity at 0.421x of Q1
+790128033,Blue,$80K - $120K,54,1302,36,0.385,59,36 transactions in 12 months; activity at 0.385x of Q1; 3 product(s)
+712215258,Silver,$40K - $60K,50,1298,22,0.571,65,22 transactions in 12 months; activity at 0.571x of Q1; no revolving balance; 2 product(s)
+755959683,Blue,Unknown,50,1296,31,0.348,55,31 transactions in 12 months; activity at 0.348x of Q1
+713693958,Blue,Less than $40K,38,1295,29,0.381,83,29 transactions in 12 months; activity at 0.381x of Q1; no revolving balance; 4 contacts with the bank; 3 inactive months
+716632758,Blue,Less than $40K,49,1295,40,0.600,50,40 transactions in 12 months; activity at 0.600x of Q1; 2 product(s)
+714665733,Blue,$60K - $80K,42,1294,26,0.444,55,26 transactions in 12 months; activity at 0.444x of Q1
+721062408,Blue,$40K - $60K,54,1294,26,0.529,53,26 transactions in 12 months; activity at 0.529x of Q1; 4 contacts with the bank; 3 inactive months
+719427333,Blue,$60K - $80K,55,1291,27,0.500,53,27 transactions in 12 months; activity at 0.500x of Q1; 4 contacts with the bank; 4 inactive months
+778176108,Blue,$60K - $80K,61,1290,38,0.462,55,38 transactions in 12 months; activity at 0.462x of Q1
+712876233,Blue,$80K - $120K,53,1289,33,0.435,60,33 transactions in 12 months; activity at 0.435x of Q1; 3 inactive months
+713182458,Blue,$80K - $120K,53,1288,29,0.450,59,29 transactions in 12 months; activity at 0.450x of Q1; 3 product(s)
+794649858,Blue,Less than $40K,58,1287,37,0.480,64,37 transactions in 12 months; activity at 0.480x of Q1; 3 product(s); 3 inactive months
+770590758,Blue,$40K - $60K,43,1285,16,0.333,55,16 transactions in 12 months; activity at 0.333x of Q1
+714578283,Blue,$60K - $80K,47,1283,28,1.154,50,28 transactions in 12 months; no revolving balance; 3 inactive months
+769170558,Blue,$60K - $80K,53,1279,41,0.708,50,41 transactions in 12 months; no revolving balance; 4 inactive months
+818923158,Blue,$60K - $80K,55,1275,31,0.476,63,31 transactions in 12 months; activity at 0.476x of Q1; 4 contacts with the bank
+715120608,Blue,$60K - $80K,44,1273,27,0.588,55,27 transactions in 12 months; activity at 0.588x of Q1; 2 product(s); 3 inactive months
+720314583,Blue,$80K - $120K,54,1273,33,0.375,55,33 transactions in 12 months; activity at 0.375x of Q1
+712674183,Blue,$40K - $60K,53,1271,36,0.200,64,36 transactions in 12 months; activity at 0.200x of Q1; 3 product(s); 3 inactive months
+771075258,Silver,$120K +,55,1268,42,0.355,70,42 transactions in 12 months; activity at 0.355x of Q1; 2 product(s); 3 inactive months
+711498258,Blue,$120K +,54,1266,34,0.308,60,34 transactions in 12 months; activity at 0.308x of Q1; 3 inactive months
+719704308,Blue,$40K - $60K,56,1265,32,0.391,55,32 transactions in 12 months; activity at 0.391x of Q1
+796343058,Blue,Less than $40K,49,1265,38,0.462,70,38 transactions in 12 months; activity at 0.462x of Q1; no revolving balance
+713580633,Blue,$40K - $60K,46,1260,27,0.688,55,27 transactions in 12 months; activity at 0.688x of Q1; no revolving balance
+715210308,Blue,Unknown,40,1260,32,0.524,57,32 transactions in 12 months; activity at 0.524x of Q1; 3 product(s); 4 contacts with the bank; 3 inactive months
+719883858,Blue,Less than $40K,58,1258,33,0.435,70,33 transactions in 12 months; activity at 0.435x of Q1; no revolving balance
+714513033,Blue,$40K - $60K,39,1257,23,0.643,55,23 transactions in 12 months; activity at 0.643x of Q1; no revolving balance
+715848408,Blue,$80K - $120K,61,1257,36,0.440,75,36 transactions in 12 months; activity at 0.440x of Q1; no revolving balance; 6 inactive months
+719580033,Blue,$60K - $80K,54,1256,21,0.400,55,21 transactions in 12 months; activity at 0.400x of Q1
+719596908,Blue,Unknown,56,1255,30,0.304,55,30 transactions in 12 months; activity at 0.304x of Q1
+771706308,Blue,$80K - $120K,46,1254,34,0.478,60,34 transactions in 12 months; activity at 0.478x of Q1; 3 inactive months
+799825758,Blue,$60K - $80K,42,1251,35,0.346,55,35 transactions in 12 months; activity at 0.346x of Q1
+713786508,Blue,$40K - $60K,42,1238,28,0.750,54,28 transactions in 12 months; no revolving balance; 3 product(s); 3 inactive months
+779046408,Blue,$40K - $60K,60,1238,30,0.579,52,30 transactions in 12 months; activity at 0.579x of Q1; 3 product(s); 4 contacts with the bank
+711743883,Blue,Less than $40K,43,1237,32,0.600,55,32 transactions in 12 months; activity at 0.600x of Q1; no revolving balance
+793889508,Blue,$40K - $60K,48,1235,37,0.682,60,37 transactions in 12 months; activity at 0.682x of Q1; no revolving balance; 3 inactive months
+713983308,Blue,$60K - $80K,60,1233,35,0.400,63,35 transactions in 12 months; activity at 0.400x of Q1; 4 contacts with the bank
+720615708,Blue,$40K - $60K,57,1232,32,0.684,55,32 transactions in 12 months; activity at 0.684x of Q1; no revolving balance
+772460508,Blue,$40K - $60K,53,1231,34,0.214,59,34 transactions in 12 months; activity at 0.214x of Q1; 3 product(s)
+709635858,Blue,Less than $40K,56,1229,27,0.350,70,27 transactions in 12 months; activity at 0.350x of Q1; no revolving balance
+717787533,Blue,Less than $40K,51,1229,34,0.478,55,34 transactions in 12 months; activity at 0.478x of Q1
+721379433,Blue,$60K - $80K,44,1227,24,0.500,55,24 transactions in 12 months; activity at 0.500x of Q1; no revolving balance
+713572683,Blue,$60K - $80K,44,1226,34,0.789,54,34 transactions in 12 months; no revolving balance; 3 product(s); 3 inactive months
+708664008,Blue,$80K - $120K,57,1222,37,0.423,83,37 transactions in 12 months; activity at 0.423x of Q1; no revolving balance; 4 contacts with the bank; 3 inactive months
+714576183,Blue,$80K - $120K,47,1222,23,0.438,60,23 transactions in 12 months; activity at 0.438x of Q1; 3 inactive months
+721485708,Blue,$80K - $120K,58,1220,36,0.333,55,36 transactions in 12 months; activity at 0.333x of Q1
+709120008,Blue,$60K - $80K,43,1217,39,1.438,50,39 transactions in 12 months; no revolving balance; 3 inactive months
+787623858,Silver,$120K +,43,1215,45,0.406,55,45 transactions in 12 months; activity at 0.406x of Q1
+711556533,Blue,Unknown,43,1212,24,0.600,60,24 transactions in 12 months; activity at 0.600x of Q1; no revolving balance; 3 inactive months
+806392908,Blue,Unknown,52,1212,33,0.320,55,33 transactions in 12 months; activity at 0.320x of Q1
+715490733,Blue,Unknown,54,1211,35,0.400,55,35 transactions in 12 months; activity at 0.400x of Q1
+709311633,Silver,$60K - $80K,41,1209,39,0.300,70,39 transactions in 12 months; activity at 0.300x of Q1; no revolving balance
+718950483,Blue,$40K - $60K,58,1208,38,0.357,64,38 transactions in 12 months; activity at 0.357x of Q1; 3 product(s); 3 inactive months
+716624133,Blue,$80K - $120K,56,1205,19,0.462,55,19 transactions in 12 months; activity at 0.462x of Q1
+713217858,Blue,Less than $40K,38,1204,28,0.333,75,28 transactions in 12 months; activity at 0.333x of Q1; no revolving balance; 3 inactive months
+710458758,Blue,Less than $40K,65,1203,30,0.579,60,30 transactions in 12 months; activity at 0.579x of Q1; 5 contacts with the bank; 3 inactive months
+715760733,Blue,$40K - $60K,58,1199,25,0.316,68,25 transactions in 12 months; activity at 0.316x of Q1; 4 contacts with the bank; 3 inactive months
+779743908,Blue,$60K - $80K,44,1196,30,0.429,70,30 transactions in 12 months; activity at 0.429x of Q1; no revolving balance
+713943783,Blue,$60K - $80K,41,1194,25,0.471,60,25 transactions in 12 months; activity at 0.471x of Q1; 3 inactive months
+715271733,Blue,Less than $40K,50,1193,35,0.346,64,35 transactions in 12 months; activity at 0.346x of Q1; 3 product(s); 3 inactive months
+780078333,Blue,$60K - $80K,56,1193,26,0.300,59,26 transactions in 12 months; activity at 0.300x of Q1; 3 product(s)
+793636308,Blue,$80K - $120K,49,1193,33,0.650,50,33 transactions in 12 months; activity at 0.650x of Q1; 2 product(s)
+719731458,Blue,$40K - $60K,56,1192,27,0.588,53,27 transactions in 12 months; activity at 0.588x of Q1; 4 contacts with the bank; 3 inactive months
+709451508,Blue,Unknown,63,1191,28,0.647,55,28 transactions in 12 months; activity at 0.647x of Q1; no revolving balance
+712650333,Blue,$60K - $80K,48,1191,40,0.481,64,40 transactions in 12 months; activity at 0.481x of Q1; 3 product(s); 3 inactive months
+787464408,Blue,$60K - $80K,53,1184,29,0.611,55,29 transactions in 12 months; activity at 0.611x of Q1; no revolving balance
+720179883,Blue,$80K - $120K,40,1179,27,0.688,64,27 transactions in 12 months; activity at 0.688x of Q1; no revolving balance; 3 product(s); 3 inactive months
+798007308,Blue,Unknown,57,1175,41,0.464,70,41 transactions in 12 months; activity at 0.464x of Q1; no revolving balance
+714217908,Blue,$40K - $60K,49,1173,32,0.391,60,32 transactions in 12 months; activity at 0.391x of Q1; 3 inactive months
+779912283,Blue,$40K - $60K,49,1172,38,0.462,60,38 transactions in 12 months; activity at 0.462x of Q1; 3 inactive months
+715049583,Blue,$60K - $80K,60,1169,31,0.409,60,31 transactions in 12 months; activity at 0.409x of Q1; 3 inactive months
+717292758,Blue,Less than $40K,55,1161,44,0.375,75,44 transactions in 12 months; activity at 0.375x of Q1; no revolving balance; 3 inactive months
+827108583,Blue,$120K +,55,1161,26,0.368,59,26 transactions in 12 months; activity at 0.368x of Q1; 3 product(s)
+798473808,Blue,$80K - $120K,48,1159,32,0.684,64,32 transactions in 12 months; activity at 0.684x of Q1; no revolving balance; 3 product(s); 3 inactive months
+717860358,Blue,$40K - $60K,40,1158,42,0.355,60,42 transactions in 12 months; activity at 0.355x of Q1; 3 inactive months
+720680058,Blue,Less than $40K,47,1145,37,0.423,55,37 transactions in 12 months; activity at 0.423x of Q1
+713308683,Blue,$80K - $120K,52,1139,39,0.444,55,39 transactions in 12 months; activity at 0.444x of Q1
+719679858,Blue,$40K - $60K,58,1135,27,0.421,59,27 transactions in 12 months; activity at 0.421x of Q1; 3 product(s)
+712523283,Blue,$120K +,55,1134,31,0.632,60,31 transactions in 12 months; activity at 0.632x of Q1; no revolving balance; 3 inactive months
+718923858,Silver,$60K - $80K,42,1131,29,0.318,55,29 transactions in 12 months; activity at 0.318x of Q1
+709103358,Blue,Less than $40K,39,1128,27,0.929,50,27 transactions in 12 months; no revolving balance; 3 inactive months
+811604133,Blue,Less than $40K,47,1126,23,0.353,64,23 transactions in 12 months; activity at 0.353x of Q1; 3 product(s); 3 inactive months
+789270033,Silver,$80K - $120K,48,1122,13,0.182,74,13 transactions in 12 months; activity at 0.182x of Q1; no revolving balance; 3 product(s)
+787541883,Blue,$80K - $120K,44,1120,27,0.350,79,27 transactions in 12 months; activity at 0.350x of Q1; no revolving balance; 3 product(s); 3 inactive months
+709855608,Blue,Less than $40K,46,1114,33,0.650,57,33 transactions in 12 months; activity at 0.650x of Q1; 3 product(s); 4 contacts with the bank; 3 inactive months
+710802258,Blue,Less than $40K,46,1111,26,0.368,60,26 transactions in 12 months; activity at 0.368x of Q1; 3 inactive months
+789886533,Blue,Less than $40K,54,1110,21,0.400,64,21 transactions in 12 months; activity at 0.400x of Q1; 3 product(s); 3 inactive months
+827111283,Blue,$80K - $120K,45,1109,28,0.474,65,28 transactions in 12 months; activity at 0.474x of Q1; 2 product(s)
+787595658,Blue,Less than $40K,57,1104,31,0.292,55,31 transactions in 12 months; activity at 0.292x of Q1
+719091333,Blue,$60K - $80K,52,1102,27,0.286,64,27 transactions in 12 months; activity at 0.286x of Q1; 3 product(s); 3 inactive months
+769574883,Blue,$40K - $60K,41,1101,37,0.276,59,37 transactions in 12 months; activity at 0.276x of Q1; 3 product(s)
+712899333,Blue,Less than $40K,47,1100,29,0.381,55,29 transactions in 12 months; activity at 0.381x of Q1
+716568708,Blue,Less than $40K,47,1099,27,0.588,60,27 transactions in 12 months; activity at 0.588x of Q1; no revolving balance; 3 inactive months
+713134458,Blue,$120K +,54,1097,24,0.500,55,24 transactions in 12 months; activity at 0.500x of Q1; no revolving balance
+769732233,Blue,$80K - $120K,40,1085,29,0.208,63,29 transactions in 12 months; activity at 0.208x of Q1; 4 contacts with the bank
+788780958,Blue,$40K - $60K,46,1073,21,0.400,60,21 transactions in 12 months; activity at 0.400x of Q1; 3 inactive months
+711089733,Blue,Less than $40K,50,1058,34,0.889,54,34 transactions in 12 months; no revolving balance; 3 product(s); 3 inactive months
+718759833,Silver,Unknown,44,1058,24,2.429,50,24 transactions in 12 months; no revolving balance; 3 inactive months
+714791208,Blue,Less than $40K,47,1039,24,0.263,60,24 transactions in 12 months; activity at 0.263x of Q1; 5 inactive months
+719068683,Blue,$40K - $60K,52,1036,25,0.250,55,25 transactions in 12 months; activity at 0.250x of Q1
+711827958,Blue,$60K - $80K,57,1032,26,0.368,60,26 transactions in 12 months; activity at 0.368x of Q1; 4 inactive months
+720902133,Blue,$40K - $60K,58,1025,35,0.667,55,35 transactions in 12 months; activity at 0.667x of Q1; no revolving balance
+710387583,Blue,$80K - $120K,55,1018,32,0.391,63,32 transactions in 12 months; activity at 0.391x of Q1; 4 contacts with the bank
+826723308,Blue,$120K +,58,1008,21,0.400,63,21 transactions in 12 months; activity at 0.400x of Q1; 4 contacts with the bank
+720476733,Blue,Less than $40K,47,1002,22,0.571,50,22 transactions in 12 months; activity at 0.571x of Q1; 2 product(s)
+785432733,Gold,Less than $40K,42,966,22,1.200,60,22 transactions in 12 months; no revolving balance; 2 product(s); 3 inactive months
+709465758,Blue,Less than $40K,62,902,31,0.409,74,31 transactions in 12 months; activity at 0.409x of Q1; no revolving balance; 3 product(s)
+793059108,Blue,$40K - $60K,50,893,22,0.375,55,22 transactions in 12 months; activity at 0.375x of Q1
