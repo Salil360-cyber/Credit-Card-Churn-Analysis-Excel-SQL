@@ -6,6 +6,8 @@ dashboard and PostgreSQL for the queries.
 
 ![Overview](docs/churn_overview.png)
 
+> **How this was built:** with AI assistance. AI tools (such as Claude, ChatGPT or Gemini) helped with the code, formulas, data and documentation. Author: Salil Gokhale.
+
 ## Key findings
 
 All numbers below are the same in Excel, SQL and Python (checked against each other).
